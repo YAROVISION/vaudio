@@ -1,0 +1,212 @@
+appId: com.yarovision.vaudio
+productName: Vaudio
+compression: maximum
+# Electron uses .lproj names on macOS and different .pak names on Windows and Linux.
+electronLanguages:
+  - uk
+  - ar
+  - de
+  - en-US
+  - en-GB
+  - en_GB
+  - es
+  - fr
+  - id
+  - it
+  - ja
+  - ko
+  - pt-BR
+  - pt_BR
+  - pt-PT
+  - pt_PT
+  - ru
+  - tr
+  - zh-CN
+  - zh_CN
+  - zh-TW
+  - zh_TW
+directories:
+  buildResources: build
+beforePack: build/before-pack.cjs
+afterPack: build/after-pack.cjs
+protocols:
+  - name: Vaudio
+    schemes:
+      - vidbee
+  - name: Vaudio Authentication
+    schemes:
+      - com.vidbee
+files:
+  # Only compiled application files belong in app.asar; tools ship via extraResources.
+  # electron-builder collects production node_modules and package.json separately.
+  - 'out/**'
+  - '!node_modules/sherpa-onnx-darwin-*{,/**}'
+  - '!node_modules/sherpa-onnx-linux-*{,/**}'
+  - '!node_modules/sherpa-onnx-win-*{,/**}'
+  - '!**/.vscode/*'
+  - '!**/.context/**'
+  - '!**/.github/**'
+  - '!node_modules/@vidbee/downloader-core{,/**}'
+  - '!node_modules/.pnpm/@vidbee+downloader-core@*/**'
+  - '!src{,/**}'
+  - '!dist/*'
+  - '!out/**/*.map'
+  - '!**/*.tsbuildinfo'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.mjs,dev-app-update.yml}'
+  - '!changelogs{,/**}'
+  - '!build{,/**}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+  - '!electron-builder.yml'
+  - '!drizzle.config.ts'
+  - '!components.json'
+  - '!renderer-react-resolve.ts'
+  # Issue #103: keep desktop binaries out of app.asar to avoid duplicated resource packaging.
+  - '!resources{,/**}'
+  - '!docs{,/**}'
+  - '!scripts{,/**}'
+  # Sourcemaps stay in `out/` for GlitchTip upload; do not ship them in the DMG.
+  - '!**/*.map'
+  # Build-only tooling that electron-builder would otherwise unpack as natives.
+  - '!node_modules/@sentry/cli{,/**}'
+  - '!node_modules/@sentry/cli-*{,/**}'
+  - '!node_modules/lightningcss{,/**}'
+  - '!node_modules/lightningcss-*{,/**}'
+  - '!node_modules/@tailwindcss{,/**}'
+  - '!node_modules/tailwindcss{,/**}'
+  - '!node_modules/@svgr{,/**}'
+  - '!node_modules/caniuse-lite{,/**}'
+  # Renderer-only packages are already bundled into out/renderer.
+  - '!node_modules/lucide-react{,/**}'
+  - '!node_modules/mermaid{,/**}'
+  - '!node_modules/@mermaid-js{,/**}'
+  - '!node_modules/dashjs{,/**}'
+  - '!node_modules/hls.js{,/**}'
+  - '!node_modules/cytoscape{,/**}'
+  - '!node_modules/cytoscape-*{,/**}'
+  - '!node_modules/elkjs{,/**}'
+  - '!node_modules/@videojs{,/**}'
+  - '!node_modules/video.js{,/**}'
+  - '!node_modules/katex{,/**}'
+  - '!node_modules/streamdown{,/**}'
+  - '!node_modules/@streamdown{,/**}'
+  - '!node_modules/pele{,/**}'
+  - '!node_modules/@shikijs{,/**}'
+  - '!node_modules/shiki{,/**}'
+  - '!node_modules/@radix-ui{,/**}'
+  - '!node_modules/jotai{,/**}'
+  - '!node_modules/@tanstack{,/**}'
+  - '!node_modules/@lobehub{,/**}'
+  - '!node_modules/sonner{,/**}'
+  - '!node_modules/@hookform{,/**}'
+  - '!node_modules/react-hook-form{,/**}'
+  - '!node_modules/next-themes{,/**}'
+  - '!node_modules/cmdk{,/**}'
+  - '!node_modules/tailwind-merge{,/**}'
+  - '!node_modules/class-variance-authority{,/**}'
+  - '!node_modules/clsx{,/**}'
+  - '!node_modules/@shadcn{,/**}'
+  - '!node_modules/tw-animate-css{,/**}'
+  - '!node_modules/@zumer{,/**}'
+  - '!node_modules/react-resizable-panels{,/**}'
+  - '!node_modules/dayjs{,/**}'
+  # Mermaid diagram rendering.
+  - '!node_modules/d3{,/**}'
+  - '!node_modules/d3-*{,/**}'
+  - '!node_modules/dagre-d3-es{,/**}'
+  - '!node_modules/dompurify{,/**}'
+  - '!node_modules/delaunator{,/**}'
+  - '!node_modules/internmap{,/**}'
+  - '!node_modules/robust-predicates{,/**}'
+  - '!node_modules/layout-base{,/**}'
+  - '!node_modules/cose-base{,/**}'
+  - '!node_modules/khroma{,/**}'
+  - '!node_modules/@upsetjs/venn.js{,/**}'
+  # Video.js renderer dependencies.
+  - '!node_modules/imsc{,/**}'
+  - '!node_modules/localforage{,/**}'
+  - '!node_modules/mux-embed{,/**}'
+  # Streamdown math and Shiki renderer dependencies.
+  - '!node_modules/parse5{,/**}'
+  - '!node_modules/oniguruma-to-es{,/**}'
+  - '!node_modules/oniguruma-parser{,/**}'
+  - '!node_modules/regex{,/**}'
+  - '!node_modules/regex-recursion{,/**}'
+  - '!node_modules/regex-utilities{,/**}'
+  # Renderer translations and diagram utilities.
+  - '!node_modules/react-i18next{,/**}'
+  - '!node_modules/i18next{,/**}'
+  - '!node_modules/lodash-es{,/**}'
+  # Main/renderer already bundle these; keep them out of app.asar.
+  # Legacy plugins load through jiti; model providers are bundled with Durable.
+  - '!node_modules/opencc-js{,/**}'
+  - '!node_modules/drizzle-orm{,/**}'
+  - '!node_modules/es-toolkit{,/**}'
+  # better-sqlite3 ships its C sources and every platform prebuild.
+  - '!node_modules/better-sqlite3/deps{,/**}'
+  - '!node_modules/better-sqlite3/src{,/**}'
+  # Web access ships demonstration media that is not used by its runtime.
+  - '!node_modules/pi-web-access/{banner.png,pi-web-fetch-demo.mp4}'
+  # Zod exports compiled JavaScript; its source tree also contains upstream tests.
+  - '!node_modules/**/zod/src{,/**}'
+  # Keep the published native prebuild and node-types.json, not compiler inputs.
+  - '!node_modules/tree-sitter-bash/src/**/*.{c,h}'
+  - '!node_modules/tree-sitter-bash/src/grammar.json'
+  - '!node_modules/tree-sitter-bash/build{,/**}'
+extraResources:
+  - from: ../../skills
+    to: skills
+    filter:
+      - '**/*'
+  - from: resources
+    to: resources
+    filter:
+      - '**/*'
+      - '!mpv{,/**}'
+      - '!deno'
+      - '!deno.exe'
+      - '!node{,/**}'
+  # NOTE: VidBee CLI is now distributed standalone via npm / brew / shell
+  # installer (NEX-148). Desktop no longer bundles `@vidbee/cli` and no
+  # longer ships a `vidbee` shim. Users install the CLI explicitly with
+  # `npm install -g @vidbee/cli` (or one of the other channels).
+win:
+  executableName: vaudio
+  target:
+    - nsis
+    - portable
+nsis:
+  artifactName: ${name}-${version}-setup.${ext}
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName}
+  createDesktopShortcut: always
+portable:
+  artifactName: ${name}-${version}-portable.${ext}
+mac:
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  notarize: true
+  artifactName: ${name}-${version}-${arch}.${ext}
+  target:
+    - target: zip
+      arch:
+        - arm64
+        - x64
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+linux:
+  target:
+    - AppImage
+    - deb
+  maintainer: YAROVISION LLC
+  category: Utility
+deb:
+  # Issue #378: fix chrome-sandbox SUID perms so the .deb launches.
+  afterInstall: build/after-install.sh
+appImage:
+  artifactName: ${name}-${version}.${ext}
+npmRebuild: true
