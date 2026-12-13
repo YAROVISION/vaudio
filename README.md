@@ -1,223 +1,246 @@
 <div align="left">
-  <a href="https://github.com/nexmoe/VidBee">
-    <img src="apps/desktop/build/icon.png" alt="Logo" width="80" height="80">
-  </a>
+  <img src="apps/desktop/build/icon.png" alt="Логотип Vaudio" width="88" height="88">
 
-  <h3>VidBee</h3>
+  <h1>Vaudio</h1>
+  <p><strong>Розробник і видавець:</strong> YAROVISION LLC</p>
   <p>
-    <a href="https://github.com/nexmoe/VidBee/stargazers"><img src="https://img.shields.io/github/stars/nexmoe/VidBee?color=ffcb47&labelColor=black&logo=github&label=Stars" /></a>
-    <a href="https://github.com/nexmoe/VidBee/graphs/contributors"><img src="https://img.shields.io/github/contributors/nexmoe/VidBee?ogo=github&label=Contributors&labelColor=black" /></a>
-    <a href="https://github.com/nexmoe/VidBee/releases"><img src="https://img.shields.io/github/downloads/nexmoe/VidBee/total?color=369eff&labelColor=black&logo=github&label=Downloads" /></a>
-    <a href="https://github.com/nexmoe/VidBee/releases/latest"><img src="https://img.shields.io/github/v/release/nexmoe/VidBee?color=369eff&labelColor=black&logo=github&label=Latest%20Release" /></a>
-    <a href="https://x.com/intent/follow?screen_name=nexmoe"><img src="https://img.shields.io/badge/Follow-%40nexmoe-1d9bf0?logo=x&labelColor=black" alt="Follow @nexmoe on X" /></a>
-    <a href="https://www.threads.com/@nexmoe"><img src="https://img.shields.io/badge/Follow-%40nexmoe-black?logo=threads&labelColor=black" alt="Follow @nexmoe on Threads" /></a>
-    <a href="https://deepwiki.com/nexmoe/VidBee"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
-    <br />
-    <br />
-    <a href="https://github.com/nexmoe/VidBee" target="_blank"><img src="screenshots/transcript-framed.webp" alt="VidBee searchable transcript with speaker labels" width="46%"/></a>
-    <a href="https://github.com/nexmoe/VidBee" target="_blank"><img src="screenshots/ai-summary-framed.webp" alt="VidBee AI summary generated from a transcript" width="46%"/></a>
-    <br />
-    <br />
+    Настільна та веб-програма для завантаження відео й аудіо з понад 1000 сайтів, локальної транскрибації мовлення на вашому комп'ютері та роботи з AI-асистентом.
   </p>
 </div>
 
-VidBee is a free, open-source desktop app that turns video and audio into an organized, searchable library. Download media from 1000+ supported sites or import local files. Create transcripts on your computer with speaker labels and timestamped playback, then summarize, translate, or ask questions with the AI provider and prompts you choose. Download queues, RSS subscriptions, flexible exports, and metadata controls keep the whole workflow in one place.
+---
 
-## 👋🏻 Getting Started
+## Зміст
 
-VidBee is currently under active development, and feedback is welcome for any [issue](https://github.com/nexmoe/VidBee/issues) encountered.
+- [Основні можливості](#-основні-можливості)
+- [Встановлення та запуск з вихідного коду](#-встановлення-та-запуск-з-вихідного-коду)
+- [Інструкція користувача Vaudio](#-інструкція-користувача-vaudio)
+  - [1. Навігація та основні розділи](#1-навігація-та-основні-розділи)
+  - [2. Завантаження відео, аудіо та плейлистів](#2-завантаження-відео-аудіо-та-плейлистів)
+  - [3. Авторизація через cookies](#3-авторизація-через-cookies)
+  - [4. Локальна транскрибація та імпорт файлів](#4-локальна-транскрибація-та-імпорт-файлів)
+  - [5. AI-асистент і промпти](#5-ai-асистент-і-промпти)
+  - [6. RSS-підписки](#6-rss-підписки)
+  - [7. Налаштування програми](#7-налаштування-програми)
+- [Веб-інтерфейс та Docker](#-веб-інтерфейс-та-docker)
+- [Структура монорепозиторію та команди перевірки](#-структура-монорепозиторію-та-команди-перевірки)
+- [Ліцензія та реквізити](#-ліцензія-та-реквізити)
 
-[📥 Download VidBee](https://vidbee.org/download/) | [📚 Documentation](https://vidbee.org/docs/)
+---
 
-> [!IMPORTANT]
->
-> **Star Us**, You will receive all release notifications from GitHub without any delay ~
+## ✨ Основні можливості
 
-If VidBee is useful to you, sharing it is one of the best ways to support the project.
+- **Завантаження медіа з 1000+ платформ** (YouTube, відеохостинги, подкасти, соцмережі) на базі `yt-dlp` та `FFmpeg` із підтримкою черг, паузи, відновлення та пакетного додавання посилань.
+- **Локальна транскрибація (Speech-to-Text)** без передачі аудіо на сторонні сервери — підтримка моделей **Whisper**, **SenseVoice**, **Parakeet** та **Qwen3-ASR** із розділенням спікерів і навігацією за таймкодами.
+- **Вбудований AI-асистент** — підсумки, виправлення граматики, FAQ, витяг фактів, переклад, ментальні карти (`Mermaid`), власні промпти та підтримка `SKILL.md`.
+- **RSS-підписки** — автоматичне відстеження каналів і стрічок із фільтрацією за ключовими словами та автозавантаженням нових випусків.
+- **Темна фірмова тема та український інтерфейс за замовчуванням** із вбудованим перемикачем на 15 мов (українська, англійська та інші).
 
-> [!IMPORTANT]
->
-> When you post about VidBee on **X** or **Threads**, please mention **@nexmoe** so I can see it and help amplify it:
-> - X: [@nexmoe](https://x.com/nexmoe)
-> - Threads: [@nexmoe](https://www.threads.com/@nexmoe)
-> - GitHub: [@nexmoe](https://github.com/nexmoe)
+---
 
-## ✨ Features
+## 🚀 Встановлення та запуск з вихідного коду
 
-### 📝 Transcribe locally with the model that fits your computer
+### Системні вимоги
 
-Create a transcript from a finished download, or import a local audio or video file. Speech recognition runs on your computer, so the media does not need to be uploaded to a transcription service.
+- **Node.js** `22.x` або новіший
+- **pnpm** `11.1.2` (активується через Corepack)
+- **Git**
 
-- Choose from local **Whisper**, **SenseVoice**, **Parakeet**, and **Qwen3-ASR** model families. VidBee can recommend a model for your computer and language, and you can download or switch models from Settings.
-- Start transcription automatically after a download and set how many transcript jobs may run at once.
-- Use source captions when available, or run local speech recognition when you need a new transcript.
-- Detect speakers automatically, or set a fixed speaker count and re-label the conversation without changing the recognized words.
-- Search spoken text or speaker names, click a timestamp, and continue playback from that exact moment.
-- Copy the transcript, export plain text or Markdown, or create a new video with selectable or burned-in captions.
+### Кроки запуску
 
-![VidBee searchable transcript with four identified speakers](screenshots/transcript-framed.webp)
+1. Клонуйте репозиторій:
+   ```bash
+   git clone https://github.com/YAROVISION/vaudio.git
+   cd vaudio
+   ```
 
-> [!NOTE]
->
-> **Local transcription, provider-controlled AI.** Speech recognition runs on your computer. When you run an AI prompt, the prompt and transcript content go to the provider you selected. Choose Ollama, LM Studio, or another local endpoint to keep the AI step on your computer too.
+2. Увімкніть `pnpm` (якщо ще не встановлено) та встановіть залежності:
+   ```bash
+   corepack enable pnpm
+   pnpm install
+   ```
 
-### 🧠 Ask AI with the provider and prompts you choose
+3. Запустіть десктопну програму в режимі розробки (скрипт автоматично завантажить `yt-dlp`, `ffmpeg`, `ffprobe` та `QuickJS` і перевірить нативні модулі):
+   ```bash
+   pnpm dev
+   ```
+   > **Примітка для терміналів всередині Electron-IDE (VS Code / Cursor / Antigravity):** якщо під час запуску виникає помилка `Cannot read properties of undefined (reading 'isPackaged')`, перед командою скиньте системну змінну середовища:
+   > ```bash
+   > unset ELECTRON_RUN_AS_NODE && pnpm dev
+   > ```
 
-Run AI prompts against the transcript without leaving VidBee. Built-in prompts can create bullet summaries, clean up grammar, generate FAQs, extract statistics, build mind maps, paraphrase text, or translate the transcript.
+### Збірка інсталяторів
 
-- Connect OpenAI, Anthropic, Google, DeepSeek, Groq, Azure, Hugging Face, OpenRouter, xAI, Ollama, or LM Studio.
-- Add a custom provider with your own name, Base URL, model ID, and API key, then test the connection before using it.
-- Import SKILL.md files, manage installed skills, try suggested requests in chat, or restore the defaults.
-- Switch the active provider without changing your prompt library. API keys are stored on your computer.
+```bash
+pnpm build          # Збірка бандлів десктопної програми
+pnpm build:mac      # Збірка DMG / ZIP для macOS (arm64 + x64)
+pnpm build:win      # Збірка NSIS / Portable для Windows
+pnpm build:linux    # Збірка AppImage / deb для Linux
+```
 
-![VidBee AI-generated transcript summary](screenshots/ai-summary-framed.webp)
+---
 
-### 📥 Download and organize video or audio
+## 📖 Інструкція користувача Vaudio
 
-Save video, audio, playlists, and channels from 1000+ supported sites. Paste one link or add a batch, then manage everything from the same desktop queue.
+### 1. Навігація та основні розділи
 
-- Track active, completed, and failed downloads in one place.
-- See live progress, speed, file size, and the format being saved.
-- Pause, resume, retry, or remove tasks without rebuilding the queue.
-- Use one-click defaults when you want a fast download, or choose formats for a specific item.
+Ліва бічна панель забезпечує швидкий доступ до всіх модулів програми:
 
-![VidBee download queue with active and completed media](screenshots/downloads-framed.webp)
-
-### 📡 Follow creators with configurable RSS subscriptions
-
-Subscribe to RSS feeds and let VidBee check for new items and add them to your download queue. Each subscription can use its own rules, so regular releases do not need the same manual setup every time.
-
-- Turn automatic downloads on or keep new items ready for manual review.
-- Filter feed items by keywords, add automatic tags, and download only the latest item when you do not want the backlog.
-- Choose a custom directory and filename template for each subscription.
-- See whether each feed item is queued, downloading, completed, failed, or still waiting.
-
-![VidBee RSS subscriptions and queued feed items](screenshots/rss-framed.webp)
-
-### 🏷️ Control formats, filenames, and metadata
-
-Choose **Auto (MP4/MKV)**, **MP4**, **MKV**, **WebM**, or **Original** for video downloads, or save audio separately. VidBee also lets you control what is written into the finished file.
-
-- Embed the source title, artist, and other available metadata.
-- Add the thumbnail as cover art, keep chapter markers, and include source or automatically generated subtitles when available.
-- Choose a filename style, decide whether to use channel subfolders, and set the default download location.
-- Keep simple defaults for everyday downloads while using custom filename templates for playlists or RSS subscriptions.
-
-See [Formats & Containers](https://vidbee.org/docs/formats/) for details.
-
-## 🎬 Built for real media workflows
-
-| Working with | VidBee helps you |
+| Розділ | Призначення |
 | --- | --- |
-| Interviews | Separate speakers, find a quote, jump back to its timestamp, and export the transcript. |
-| Podcasts | Create a searchable episode transcript, summarize the discussion, and use RSS to keep new episodes organized. |
-| Lectures | Search for an explanation, translate the transcript, and turn a long recording into structured notes. |
-| YouTube and saved videos | Download from a supported page or import a local file, preserve available captions and metadata, and manage everything in one queue. |
+| **Головна** | Додавання посилань, імпорт локальних файлів, активна черга завантажень та бібліотека. |
+| **Чат** | AI-робочий простір для спілкування з асистентом, роботи зі збереженими відео та навичками. |
+| **Пошук** | Миттєвий глобальний пошук за назвами завантажень, транскриптами та спікерами. |
+| **Підписки** | Управління RSS-каналами й автоматичними правилами завантаження. |
+| **Налаштування** | Параметри завантажень, мови, теми, cookies, транскрибації, AI-провайдерів та MCP. |
+| **Про програму** | Відомості про версію **Vaudio**, реквізити **YAROVISION LLC**, стан рушія завантажень і діагностика. |
 
-## 🌐 Supported Sites
+---
 
-VidBee works with 1000+ supported video and audio sites. Browse the current list at [vidbee.org/supported-sites](https://vidbee.org/supported-sites/).
+### 2. Завантаження відео, аудіо та плейлистів
 
-## 🧱 Web + API (Docker-ready)
+1. Скопіюйте посилання на відео, аудіо, канал або плейлист.
+2. На екрані **Головна** вставте URL у поле введення (можна вставити одразу кілька посилань).
+3. Оберіть режим завантаження:
+   - **Швидке завантаження (в один клік)** — використовує наперед обрані вами якість і контейнер за замовчуванням.
+   - **Ручний вибір формату** — дозволяє переглянути доступні відео- й аудіодоріжки, роздільну здатність, кодеки та обрати точний варіант або завантажити лише аудіо.
+4. У черзі завантажень відображаються прогрес, швидкість, розмір і статус кожного завдання. Доступні дії:
+   - поставити на **паузу** або **відновити** завантаження;
+   - **повторити** при мережевій помилці;
+   - відкрити збережений файл або папку призначення;
+   - запустити чи переглянути **транскрипт** прямо з картки завершеного завдання.
 
-This monorepo now includes:
+---
 
-- `packages/downloader-core`: Shared yt-dlp/ffmpeg download core
-- `apps/api`: Fastify API server with oRPC and SSE events
-- `apps/web`: TanStack Start web client using oRPC
+### 3. Авторизація через cookies
 
-Run locally:
+Для сайтів, які вимагають вхід в акаунт або підтвердження віку:
+
+1. Відкрийте **Налаштування → Cookies**.
+2. Оберіть один із способів:
+   - **Читання з браузера** (Chrome, Firefox, Edge тощо — ви повинні бути авторизовані на потрібному сайті в цьому браузері).
+   - **Файл `cookies.txt` (Netscape)** — експортуйте cookies із браузера та вкажіть шлях до файлу.
+   - **Розширення браузера** — увімкніть розширення з `apps/extension` (працює з запущеним десктопним Vaudio через локальний порт `127.0.0.1:27100`).
+3. **Для користувачів macOS:** якщо система блокує доступ до cookies браузера, відкрийте **Системні параметри → Конфіденційність і безпека → Файли та папки** та дозвольте доступ для **Vaudio**, після чого перезапустіть програму.
+
+---
+
+### 4. Локальна транскрибація та імпорт файлів
+
+Розпізнавання мовлення виконується **локально на вашому комп'ютері**:
+
+1. **Автоматично або вручну:** у налаштуваннях можна увімкнути автоматичну транскрибацію одразу після завершення завантаження або запускати її вручну для потрібного запису.
+2. **Імпорт власного медіафайлу:** перетягніть локальне відео чи аудіо у вікно програми або скористайтеся кнопкою імпорту на головному екрані.
+3. **Вибір моделі:** у **Налаштуваннях → Транскрибація** оберіть або завантажте потрібну модель (**Whisper**, **SenseVoice**, **Parakeet**, **Qwen3-ASR**) залежно від мови та ресурсів вашого ПК.
+4. **Робота з готовим транскриптом:**
+   - натисніть на будь-який рядок або таймкод, щоб почати відтворення саме з цієї секунди;
+   - увімкніть визначення спікерів або задайте фіксовану кількість співрозмовників і перейменуйте їх;
+   - використовуйте пошук по тексту транскрипту;
+   - експортуйте результат у **звичайний текст**, **Markdown**, **PDF**, картку-зображення або згенеруйте відео з вшитими чи окремими субтитрами.
+
+---
+
+### 5. AI-асистент і промпти
+
+1. Перейдіть у **Налаштування → AI-провайдери** та підключіть бажаний сервіс:
+   - локальні сервери: **Ollama**, **LM Studio** або будь-який OpenAI-сумісний локальний endpoint (усі дані залишаються на вашому комп'ютері);
+   - хмарні API за вашим ключем: OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, OpenRouter, xAI, Azure тощо.
+2. У вікні транскрипту або в розділі **Чат** запускайте вбудовані сценарії:
+   - короткий підсумок пунктами;
+   - виправлення граматики;
+   - генерація FAQ та ключових фактів;
+   - переклад тексту;
+   - побудова ментальної карти (`Mermaid`).
+3. Ви можете створювати власні промпти та імпортувати навички у форматі `SKILL.md`.
+
+---
+
+### 6. RSS-підписки
+
+1. Відкрийте розділ **Підписки** та натисніть кнопку додавання нової підписки.
+2. Вставте посилання на канал або RSS-стрічку.
+3. Налаштуйте правила:
+   - автоматичне завантаження нових публікацій або ручний режим перегляду;
+   - фільтрація за ключовими словами;
+   - опція завантаження лише найновішого запису (без старого архіву);
+   - окрема папка збереження та власний шаблон імені файлу.
+
+---
+
+### 7. Налаштування програми
+
+У розділі **Налаштування** доступні всі ключові параметри:
+
+- **Мова інтерфейсу:** за замовчуванням встановлено **Українську**, але у випадаючому списку доступний перемикач усіх підтримуваних мов.
+- **Тема оформлення:** за замовчуванням увімкнена фірмова **темна тема Vaudio** (`#2B3034` / `#627C8C` / `#E93C35`); за потреби можна перемкнути на світлу або системну.
+- **Папка збереження:** за замовчуванням `~/Downloads/Vaudio` (або `%USERPROFILE%\Downloads\Vaudio` на Windows).
+- **Формати та метадані:** вибір контейнера (`Auto (MP4/MKV)`, `MP4`, `MKV`, `WebM`, `Original`), вбудовування обкладинки, розділів, субтитрів та метаданих.
+- **Іменування файлів:** стилі імен (`classic`, `basic`, `pretty`, `nerdy`), створення підпапок каналів.
+- **Мережа та поведінка:** проксі-сервер, обмеження кількості одночасних завантажень, згортання в системний трей, автозапуск та налаштування локального MCP-сервера.
+
+---
+
+## 🌐 Веб-інтерфейс та Docker
+
+Окрім десктопної версії, репозиторій містить веб-клієнт (`apps/web`) та API-сервер (`apps/api`).
+
+### Локальний запуск Web + API
 
 ```bash
 pnpm run start:web
 ```
 
-This command starts `apps/api` and `apps/web` together.
+- Веб-інтерфейс буде доступний на порту `3000`.
+- API-сервер працюватиме на порту `3100`.
 
-Run with Docker:
+### Запуск через Docker Compose
 
 ```bash
 docker compose up -d --build
 ```
 
-Run with GitHub Container Registry images:
-
-```yaml
-services:
-  api:
-    image: ghcr.io/nexmoe/vidbee-api:latest
-    environment:
-      VIDBEE_API_HOST: 0.0.0.0
-      VIDBEE_API_PORT: 3100
-      VIDBEE_DOWNLOAD_DIR: /data/downloads
-      VIDBEE_DATA_DIR: /data/vidbee
-      VIDBEE_HISTORY_STORE_PATH: /data/vidbee/vidbee.db
-    ports:
-      - "3100:3100"
-    volumes:
-      # Replace the named volume with /path/on/your/NAS:/data/downloads
-      # when downloaded files must be directly visible on the host.
-      - vidbee-downloads:/data/downloads
-      - vidbee-data:/data/vidbee
-    restart: unless-stopped
-
-  web:
-    image: ghcr.io/nexmoe/vidbee-web:latest
-    depends_on:
-      - api
-    ports:
-      - "3000:3000"
-    restart: unless-stopped
-
-volumes:
-  vidbee-downloads:
-  vidbee-data:
-```
-
-Stop services:
+Зупинка сервісів:
 
 ```bash
 docker compose down
 ```
 
-Optional env vars (via `.env`):
+---
 
-```bash
-VIDBEE_API_PORT=3100
-VIDBEE_WEB_PORT=3000
-# Optional host or NAS bind mount. The named volume remains the default.
-VIDBEE_DOWNLOAD_DIR_HOST=/path/on/your/NAS/downloads
+## 🧱 Структура монорепозиторію та команди перевірки
+
+```text
+├── apps/
+│   ├── desktop/      # Основний десктопний застосунок (Electron + React + Vite)
+│   ├── web/          # Веб-клієнт (TanStack Start)
+│   ├── api/          # API-сервер (Fastify + oRPC + SSE)
+│   ├── extension/    # Розширення для браузера (WXT)
+│   └── cli/          # CLI-клієнт
+├── packages/
+│   ├── downloader-core/     # Ядро завантажень (yt-dlp / FFmpeg)
+│   ├── transcription/       # Локальне розпізнавання мовлення (Whisper / Sherpa-ONNX)
+│   ├── i18n/                # Локалізації (uk за замовчуванням + 14 мов)
+│   ├── ui/                  # Спільна бібліотека UI-компонентів і тема Vaudio
+│   ├── db/                  # Схема SQLite / Drizzle
+│   ├── task-queue/          # Черга завдань
+│   ├── subscriptions-core/  # Логіка RSS-підписок
+│   └── logger/              # Логування
+└── skills/           # Вбудовані AI-навички (SKILL.md)
 ```
 
-Storage inside the API container:
+Корисні скрипти для розробки та перевірки якості коду:
 
-- `/data/downloads` — media files (`VIDBEE_DOWNLOAD_DIR`)
-- `/data/vidbee` — `vidbee.db` (queue, history, transcripts, subscriptions), settings, uploaded cookies, and transcription models (`VIDBEE_DATA_DIR`)
+```bash
+pnpm run check:i18n   # Перевірка повноти всіх мовних файлів відносно en.json
+pnpm run typecheck    # Перевірка типів TypeScript у main та renderer
+pnpm run check        # Повна перевірка Biome/Ultracite, i18n, типів і тестів
+```
 
-The web API uses the same SQLite file layout as Desktop: one `vidbee.db` for the download queue, history, transcripts, and RSS subscriptions. The web UI talks to the server filesystem, not the browser. Use **Save to this computer** to pull a finished file down, and upload a Netscape `cookies.txt` for authenticated sites. If you already stored sqlite under `/data/downloads/.vidbee`, VidBee keeps using that directory until `/data/vidbee/vidbee.db` exists.
+---
 
-## 🤝 Contributing
+## 📄 Ліцензія та реквізити
 
-You are welcome to join the open source community to build together. For more details, check out:
-
-- Monorepo apps:
-  - `apps/desktop`: VidBee desktop app
-  - `apps/extension`: Browser extension (WXT)
-  - Documentation: [vidbee.org/docs](https://vidbee.org/docs/)
-  - `apps/desktop/docs/glitchtip.md`: GlitchTip and `sentry-cli` setup for desktop monitoring
-- [Contributing Guide](./CONTRIBUTING.md)
-- [DeepWiki Documentation](https://deepwiki.com/nexmoe/VidBee)
-
-## 📄 License
-
-This project is distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
-
-## 🙏 Thanks
-
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) - The powerful video downloader engine
-- [FFmpeg](https://ffmpeg.org/) - The multimedia framework for video and audio processing
-- [Electron](https://www.electronjs.org/) - Build cross-platform desktop apps
-- [React](https://react.dev/) - The UI library
-- [Vite](https://vitejs.dev/) - Next generation frontend tooling
-- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
-- [shadcn/ui](https://ui.shadcn.com/) - Beautifully designed components
+- **Продукт:** Vaudio
+- **Компанія / Видавець:** YAROVISION LLC
+- **Репозиторій:** [github.com/YAROVISION/vaudio](https://github.com/YAROVISION/vaudio)
+- **Ліцензія:** MIT — деталі у файлі [`LICENSE`](LICENSE).
