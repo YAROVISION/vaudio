@@ -1,0 +1,14 @@
+{
+  "extensionName": {
+    "message": "Vaudio Video Downloader"
+  },
+  "extensionDescription": {
+    "message": "Download videos from over 1,000 websites with Vaudio."
+  },
+  "downloadWithVidBee": {
+    "message": "Download with Vaudio"
+  },
+  "hideButton": {
+    "message": "Hide"
+  }
+}
