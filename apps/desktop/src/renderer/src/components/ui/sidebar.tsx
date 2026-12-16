@@ -57,8 +57,8 @@ export function Sidebar({
     {
       id: 'subscriptions',
       active: currentPage === 'subscriptions',
-      icon: appSidebarIcons.subscriptions,
-      label: t('menu.rss'),
+      icon: appSidebarIcons.help,
+      label: t('menu.help'),
       onClick: () => onPageChange('subscriptions')
     }
   ]

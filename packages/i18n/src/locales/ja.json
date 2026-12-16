@@ -493,7 +493,8 @@
     "preferences": "設定",
     "supportedSites": "サポートされているサイト",
     "tools": "ツール",
-    "theme": "テーマ："
+    "theme": "テーマ：",
+    "help": "ヘルプ"
   },
   "notifications": {
     "copyFailed": "クリップボードへのコピーに失敗",
@@ -2270,5 +2271,21 @@
     "searchFailed": "ローカルコンテンツを検索できませんでした。もう一度入力してください。",
     "openFailed": "この結果を開けませんでした。内容が変更されたか、会話が応答を生成中の可能性があります。",
     "contentLimitHint": "各種類の先頭 {{count}} 件を表示しています。検索条件を絞り込んでください。"
+  },
+  "help": {
+    "title": "ヘルプとドキュメント",
+    "subtitle": "ダウンロード、文字起こし、AIプロンプト、Cookie、RSSのガイド",
+    "openOnline": "オンラインで開く",
+    "searchPlaceholder": "ドキュメントを検索...",
+    "clearSearch": "検索をクリア",
+    "searchResults": "{{count}} 件の結果",
+    "noResults": "該当する記事が見つかりませんでした。",
+    "previous": "前へ",
+    "next": "次へ",
+    "categories": {
+      "gettingStarted": "はじめに",
+      "features": "機能",
+      "setup": "設定とトラブルシューティング"
+    }
   }
 }

@@ -493,7 +493,8 @@
     "preferences": "Tercihler",
     "supportedSites": "Desteklenen Siteler",
     "tools": "Araçlar",
-    "theme": "Tema:"
+    "theme": "Tema:",
+    "help": "Yardım"
   },
   "notifications": {
     "copyFailed": "Panoya kopyalanamadı",
@@ -2270,5 +2271,21 @@
     "searchFailed": "Yerel içerikte arama yapılamadı. Aramanızı yeniden yazın.",
     "openFailed": "Bu sonuç açılamadı. İçerik değişmiş veya sohbet meşgul olabilir.",
     "contentLimitHint": "Her içerik türü için ilk {{count}} eşleşme gösteriliyor. Aramanızı daraltın."
+  },
+  "help": {
+    "title": "Yardım ve Belgeler",
+    "subtitle": "İndirmeler, transkriptler, YZ istemleri, çerezler ve RSS kılavuzları",
+    "openOnline": "Çevrimiçi aç",
+    "searchPlaceholder": "Belgelerde ara...",
+    "clearSearch": "Aramayı temizle",
+    "searchResults": "{{count}} sonuç",
+    "noResults": "Eşleşen makale bulunamadı.",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "categories": {
+      "gettingStarted": "Başlangıç",
+      "features": "Özellikler",
+      "setup": "Kurulum ve Sorun Giderme"
+    }
   }
 }

@@ -1,3 +1,4 @@
+import { BookOpen } from 'lucide-react'
 import MingcuteChatFill from '~icons/mingcute/chat-3-fill'
 import MingcuteChatLine from '~icons/mingcute/chat-3-line'
 import MingcuteCheckCircleFill from '~icons/mingcute/check-circle-fill'
@@ -18,6 +19,7 @@ import type { AppSidebarIcon } from './app-sidebar'
 
 interface AppSidebarIcons {
   chat: AppSidebarIcon
+  help: AppSidebarIcon
   home: AppSidebarIcon
   transcripts: AppSidebarIcon
   subscriptions: AppSidebarIcon
@@ -31,6 +33,10 @@ const appSidebarIcons: AppSidebarIcons = {
   chat: {
     active: MingcuteChatFill,
     inactive: MingcuteChatLine
+  },
+  help: {
+    active: BookOpen,
+    inactive: BookOpen
   },
   home: {
     active: MingcuteHome4Fill,

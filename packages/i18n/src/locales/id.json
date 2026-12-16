@@ -493,7 +493,8 @@
     "preferences": "Preferensi",
     "supportedSites": "Situs yang Didukung",
     "tools": "Alat",
-    "theme": "Tema:"
+    "theme": "Tema:",
+    "help": "Bantuan"
   },
   "notifications": {
     "copyFailed": "Gagal menyalin ke clipboard",
@@ -2270,5 +2271,21 @@
     "searchFailed": "Tidak dapat mencari konten lokal. Ketik ulang pencarian Anda.",
     "openFailed": "Tidak dapat membuka hasil ini. Kontennya mungkin telah berubah atau percakapan sedang sibuk.",
     "contentLimitHint": "Menampilkan {{count}} kecocokan pertama untuk setiap jenis konten. Persempit pencarian Anda."
+  },
+  "help": {
+    "title": "Bantuan & Dokumentasi",
+    "subtitle": "Panduan unduhan, transkrip, prompt AI, cookie, dan RSS",
+    "openOnline": "Buka online",
+    "searchPlaceholder": "Cari dokumentasi...",
+    "clearSearch": "Hapus pencarian",
+    "searchResults": "{{count}} hasil",
+    "noResults": "Tidak ada artikel yang cocok.",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "categories": {
+      "gettingStarted": "Memulai",
+      "features": "Fitur",
+      "setup": "Pengaturan & Pemecahan Masalah"
+    }
   }
 }

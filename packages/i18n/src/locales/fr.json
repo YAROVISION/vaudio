@@ -493,7 +493,8 @@
     "preferences": "Préférences",
     "supportedSites": "Sites Supportés",
     "tools": "Outils",
-    "theme": "Thème :"
+    "theme": "Thème :",
+    "help": "Aide"
   },
   "notifications": {
     "copyFailed": "Échec de la copie dans le presse-papiers",
@@ -2270,5 +2271,21 @@
     "searchFailed": "Impossible de rechercher le contenu local. Saisissez à nouveau votre recherche.",
     "openFailed": "Impossible d’ouvrir ce résultat. Le contenu a peut-être changé ou la conversation est occupée.",
     "contentLimitHint": "Les {{count}} premiers résultats de chaque type sont affichés. Affinez votre recherche."
+  },
+  "help": {
+    "title": "Aide et documentation",
+    "subtitle": "Guides pour les téléchargements, transcriptions, prompts IA, cookies et RSS",
+    "openOnline": "Ouvrir en ligne",
+    "searchPlaceholder": "Rechercher dans la documentation...",
+    "clearSearch": "Effacer la recherche",
+    "searchResults": "{{count}} résultats",
+    "noResults": "Aucun article correspondant trouvé.",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "categories": {
+      "gettingStarted": "Premiers pas",
+      "features": "Fonctionnalités",
+      "setup": "Configuration et dépannage"
+    }
   }
 }

@@ -1,0 +1,480 @@
+[
+  {
+    "slug": "index",
+    "shortTitle": "Overview",
+    "title": "VidBee Docs: Set Up Downloads and Local Transcripts",
+    "description": "Set up VidBee with step-by-step guides for video downloads, local transcription, and RSS. Find format settings, configure cookies, and fix common errors.",
+    "canonical": "https://vidbee.org/docs/",
+    "categoryId": "getting-started",
+    "order": 1,
+    "headings": [
+      {
+        "id": "features",
+        "level": 2,
+        "text": "Features"
+      },
+      {
+        "id": "setup-and-access",
+        "level": 2,
+        "text": "Setup and access"
+      },
+      {
+        "id": "quick-links",
+        "level": 2,
+        "text": "Quick links"
+      }
+    ],
+    "markdown": "# VidBee Docs: Set Up Downloads and Local Transcripts\n\nVidBee is a desktop app for video and audio. It queues downloads with yt-dlp, transcribes files on your machine, runs AI prompts on those transcripts, and watches subscriptions for new posts.\n\nThese docs start with the four features you will use every day, then cover cookies, formats, and troubleshooting.\n\n## Features\n\n- [Download](/docs/download/): Queue video and audio from 1000+ sites. Format picker, playlists, one-click, cookies, logs.\n- [Transcripts](/docs/transcribe/): Local speech-to-text in 100+ languages, speakers, search, export, offline models.\n- [AI Prompts](/docs/ai-prompts/): Built-in and custom prompts, many providers (cloud or local), share images.\n- [Subscriptions](/docs/rss/): Per-feed folders, keyword filters, latest-only, and manual queue.\n\n## Setup and access\n\n- [vidbee:// Protocol](/docs/protocol/): Start a download from the browser.\n- [Formats & Containers](/docs/formats/): MP4, MKV, WebM, or yt-dlp defaults.\n- [Cookies](/docs/cookies/): Install the VidBee browser extension first for signed-in downloads; manual alternatives are also available.\n- [FAQ](/docs/faq/): Common errors and fixes.\n\n## Quick links\n\n- [VidBee website](https://vidbee.org/)\n- [Supported sites](https://vidbee.org/supported-sites/)\n- [Features](https://vidbee.org/features/)"
+  },
+  {
+    "slug": "download",
+    "shortTitle": "Downloads",
+    "title": "VidBee Downloads: Queue, Quality, Playlists",
+    "description": "Download video and audio from YouTube, TikTok, and 1000+ sites in VidBee. Choose quality, queue playlists, watch progress, and keep every file on your device.",
+    "canonical": "https://vidbee.org/docs/download/",
+    "categoryId": "features",
+    "order": 2,
+    "headings": [
+      {
+        "id": "core-features",
+        "level": 2,
+        "text": "Core features"
+      },
+      {
+        "id": "add-a-download",
+        "level": 2,
+        "text": "Add a download"
+      },
+      {
+        "id": "format-picker",
+        "level": 2,
+        "text": "Format picker"
+      },
+      {
+        "id": "playlists-and-channels",
+        "level": 2,
+        "text": "Playlists and channels"
+      },
+      {
+        "id": "queue-selection-and-files",
+        "level": 2,
+        "text": "Queue, selection, and files"
+      },
+      {
+        "id": "details-and-logs",
+        "level": 2,
+        "text": "Details and logs"
+      },
+      {
+        "id": "when-a-download-fails",
+        "level": 2,
+        "text": "When a download fails"
+      },
+      {
+        "id": "download-settings",
+        "level": 2,
+        "text": "Download settings"
+      }
+    ],
+    "markdown": "# VidBee Downloads: Queue, Quality, Playlists\n\nVidBee is a desktop queue for video and audio. Paste a link, pick a format, and the file lands in a folder you control. No account. No cloud copy of the media.\n\n## Core features\n\n- **1000+ sites** — paste a video, audio, playlist, or channel link\n- **Format picker** — quality, codec, fps, audio language, custom folder\n- **Playlists** — select items or a start–end range\n- **One-click** — skip the picker and use your default type, quality, and container\n- **Queue** — progress, cancel, retry, multi-select, open the file\n- **Details and logs** — source, format, yt-dlp command and output\n- **Local files** — folder you choose; cookies when a site needs a session\n\n![Download queue with active and finished items](/docs/download/download-queue.png)\n\nThe home list is both the live queue and history. Filter by **All**, **Active**, **Completed**, or **Error**. Each row shows status, date, quality, and size. Audio items get an **Audio** badge. Items that came from a subscription get a **Subscription** badge.\n\n## Add a download\n\n1. Click **Add URL** (or press the paste shortcut when the popover is open).\n2. Paste a video, audio, playlist, or channel link. Invalid clipboard text is rejected.\n3. Click **Fetch** to load title, duration, and formats.\n4. Choose **Video** or **Audio**, pick a quality, and click **Download Video** or **Download Audio**.\n\n![Format picker with 1080p and 720p options](/docs/download/download-formats.png)\n\nYou can also:\n\n- **Drop a URL** onto the home page to start a download.\n- **Drop an audio or video file** to send it to [transcripts](/docs/transcribe/) instead.\n- Start from the browser with the [vidbee:// protocol](/docs/protocol/), including playlists.\n\n**One-click download** (the **OFF/ON** control next to Add URL, or **Settings → General**) skips the format picker and uses your default type, quality, and container. Turn it off when you want to choose a specific stream.\n\n## Format picker\n\nAfter **Fetch**, the dialog shows the title, uploader, duration, and thumbnail.\n\n- **Video / Audio** tabs switch between picture streams and audio-only extracts (M4A, Opus, MP3, and similar).\n- Each video row shows resolution (`1080p`, `1080p60`, `1440p`), container, codec, fps, and size.\n- Audio rows show bitrate and language when the source has more than one track. VidBee can **remember the last audio language** you picked (**Settings → Advanced**).\n\n![Audio tab with bitrate, language, and Download Audio](/docs/download/download-audio.png)\n\n- Pick a **custom folder** for this job only. Later jobs still use **Settings → General → Download location**.\n- Open **Advanced options** for a **start–end time range** (clip a chapter) and **download subtitles** for this job.\n\n![Advanced options: container, codec, frame rate, and time range](/docs/download/download-advanced.png)\n\nIf the site cannot deliver the stream you picked (common on premium 4K tiers), VidBee falls back to the best available and shows **Selected format unavailable** on the finished row.\n\nMerged video defaults to MP4 and falls back to MKV when the codecs cannot sit in MP4. Change the default in [Formats & Containers](/docs/formats/), or per one-click download in **Settings → General → Container**.\n\n## Playlists and channels\n\nSwitch the dialog to **Playlist** (or paste a playlist/channel URL). VidBee loads the entry list so you can:\n\n- Select or deselect individual videos.\n- Set a **start** and **end** index instead of the whole list.\n- Download the selection as video or audio.\n\n![Playlist picker with six Northwind Studio Season 1 episodes selected](/docs/download/download-playlist.png)\n\nOn the home list, playlist jobs group under the playlist title with a collapsed progress count (`3 / 12 completed`). Expand the group to manage each item. Right-click the group to **remove the playlist history** (optional file delete).\n\n## Queue, selection, and files\n\nWhile a job runs you see percent, downloaded/total size, speed, and ETA, plus a thin progress bar. **Cancel** stops an active or pending job.\n\nOn a finished row you can:\n\n- **Double-click** to open the file.\n- **Open folder** next to the file.\n- **Copy** the file to the clipboard (macOS-friendly for pasting into other apps).\n- **Retry** a failed or cancelled job.\n- Jump to the [transcript](/docs/transcribe/) when the file is still on disk.\n\nRight-click a row for the same actions, plus **Copy URL**, **Show details**, **Delete file**, or **Remove from list**. Removing from the list keeps the file unless you choose delete.\n\n![Download row context menu: open, copy, transcript, details, delete](/docs/download/download-context-menu.png)\n\nSelect multiple history items with the checkbox on the thumbnail, **Select visible**, or **Ctrl/Cmd+A**. **Remove selected** can leave files on disk or delete them too.\n\n## Details and logs\n\nOpen **Show details** (or the details tab in the side sheet) for source, playlist position, format, codec, saved filename, timestamps, and tags.\n\n![Details sheet with source, format, codec, saved file, and tags](/docs/download/download-details.png)\n\nThe **Logs** tab shows the live or saved yt-dlp output and the exact command VidBee ran. Scroll up to pause auto-scroll.\n\n![Logs tab with the yt-dlp command and saved download output](/docs/download/download-logs.png)\n\n## When a download fails\n\n- Confirm the link opens in a browser, then retry.\n- For age-gated, private, or “sign in to confirm you are not a bot” pages, start with the [VidBee browser extension](/docs/cookies/) to provide cookies. Failed rows that look like a session problem show **Set up cookies**.\n- **View logs** and **Report this error** (GitHub or in-app feedback) attach the URL, command, and log.\n- Slow jobs: lower **Maximum number of active downloads**, check the **proxy**, or avoid starting too many at once.\n\n## Download settings\n\nThese live in **Settings** and apply to new jobs (including subscriptions).\n\n**General**\n\n- Download location\n- One-click download, default type (video/audio), quality preset (Best ≤4K down to Worst ≤360p), container\n- Theme and interface language\n- Launch at startup (macOS/Windows)\n- Hide Dock icon on close (macOS)\n\n![Settings General: download location, one-click, theme, and language](/docs/download/download-settings-general.png)\n\n**Metadata** (written into the saved file when the source provides it)\n\n- Filename style (`pretty`, `classic`, `basic`, `nerdy`) and optional **via VidBee** suffix\n- Save single videos without a channel subfolder\n- Embed subtitles, write auto-generated captions, embed thumbnail, embed metadata, embed chapters\n\n![Settings Metadata: filename style, via VidBee suffix, and embed options](/docs/download/download-settings-metadata.png)\n\n**Cookies** — use the VidBee browser extension first. Direct browser-profile reading and `cookies.txt` files are manual alternatives. See [Cookies](/docs/cookies/).\n\n**Advanced**\n\n- Maximum concurrent downloads (1–10)\n- HTTP/HTTPS proxy\n- Download source for engines and models (Official, China/ModelScope, or Auto)\n- Custom yt-dlp configuration file\n- Download finished notifications\n- Remember last audio language"
+  },
+  {
+    "slug": "transcribe",
+    "shortTitle": "Transcripts",
+    "title": "VidBee Transcripts: Local Speech-to-Text",
+    "description": "Turn videos and audio into searchable transcripts in VidBee. Local speech-to-text in 100+ languages, speaker labels, search, and export stay on your computer.",
+    "canonical": "https://vidbee.org/docs/transcribe/",
+    "categoryId": "features",
+    "order": 3,
+    "headings": [
+      {
+        "id": "core-features",
+        "level": 2,
+        "text": "Core features"
+      },
+      {
+        "id": "how-to-start-it",
+        "level": 2,
+        "text": "How to start it"
+      },
+      {
+        "id": "read-a-transcript",
+        "level": 2,
+        "text": "Read a transcript"
+      },
+      {
+        "id": "a-local-transcription-check",
+        "level": 2,
+        "text": "A local transcription check"
+      },
+      {
+        "id": "browser-transcripts",
+        "level": 2,
+        "text": "Browser transcripts"
+      },
+      {
+        "id": "languages",
+        "level": 2,
+        "text": "Languages"
+      },
+      {
+        "id": "export",
+        "level": 2,
+        "text": "Export"
+      },
+      {
+        "id": "transcription-settings",
+        "level": 2,
+        "text": "Transcription settings"
+      },
+      {
+        "id": "privacy",
+        "level": 2,
+        "text": "Privacy"
+      }
+    ],
+    "markdown": "# VidBee Transcripts: Local Speech-to-Text\n\nAfter a file finishes downloading, VidBee turns the soundtrack into text **on this computer**. Recognition uses local AI models. The audio is not sent to a cloud speech API, so interviews and other sensitive files can stay private and work offline once the models are installed.\n\nThe transcript is searchable, labeled by speaker, and stays next to playback so you can jump to any line.\n\n## Core features\n\n- **Speaker recognition** — split voices, see talking time, and jump to each person\n- **Accurate transcriptions** — pick a local model, then read timestamped text next to the player\n- **100+ languages** — Whisper auto-detects speech; other families specialize in CJK or English\n- **Search** — find a word or phrase, highlight matches, copy a passage, seek to that moment\n- **Export** — text, Markdown, subtitles, or a video with captions\n- **Privacy** — speech stays on this computer; models run without a network after the first download\n- **Queue** — drop many files; VidBee works through them in the background\n\nOpen **Transcripts** in the sidebar, or open a finished download and start a transcript from there. You can also import a local audio or video file with **Add audio or video**, or drop/paste a media file onto the Transcripts page.\n\n![Transcript library with ready, caption, and processing items](/docs/transcribe/transcribe-library.png)\n\nThe library is marked **Experimental** and may later merge into Downloads. Status on each row:\n\n- **Queued / Processing / Retrying soon** — a local ASR job is waiting or running\n- **Transcript ready** — local speech-to-text finished (sparkle icon)\n- **Video captions** — a subtitle track from the download (captions icon)\n- **No speech** — the file was scanned and had no voice\n- **Cancelled** or an error line — retry from the row or the transcript page\n\n## How to start it\n\n1. Download a video or audio file, import one from disk, or drop a file onto Transcripts.\n2. Wait until the media is saved.\n3. Click the item in **Transcripts**, or use **Transcribe** / **View transcript** on the download row.\n4. Optional: enable **Transcribe after download** in **Settings → Transcription**. New successful downloads then queue a background transcript. Files with no speech are skipped. Turning the setting off does not cancel jobs already queued.\n\nYou can queue many audio or video files at once — a folder of interviews, a podcast backlog, or a batch of imports. Recognition has a concurrency cap (default one job) so models do not fill RAM. Raise **Maximum number of active transcripts** if this computer has enough memory. A long file stays in **Processing** until it completes. You can **Stop** a running job and **Retry** a failed one.\n\nFirst use downloads the selected ASR models to disk. A banner shows progress. After that, transcription does not need the network. **Settings → Transcription** can redownload models, switch the active model, or delete unused ones.\n\n## Read a transcript\n\nThe transcript page keeps the media on the left and the text on the right. Drag the handle to resize or collapse the text panel.\n\n![Transcript with speaker labels and timed captions](/docs/transcribe/transcribe-detail.png)\n\n**Player**\n\n- Play, pause, seek, volume, mute, playback speed, skip ±15s, fullscreen\n- Optional on-player subtitles\n- If in-page playback fails, you can still read the transcript; open the file from Downloads if you need another player\n- A **now playing** bar stays available if you leave the page; it remembers position\n\n**Search and captions**\n\n- Each line has a timestamp. Click a line (or a word) to jump in the player\n- Search finds a word or phrase across the transcript (including speaker names). Matches highlight in the list; next/previous moves between them\n- Drag to select a passage, then **copy** it or **share image** of the quote\n- Follow-mode keeps the current line in view; scroll away to pause, then **Return to the position playing now**\n\n**Speaker recognition**\n\nVidBee separates overlapping voices and labels each speaker. Colored avatars and talking-time bars sit under the player — click a bar to jump to that person.\n\n- **Adjust speakers** pins a count (Auto, 1, 2, …) and re-labels the current text without re-running recognition\n- The **Info** tab shows channel, duration, file, model, language, speaker count, and segment count\n\n![Adjust speakers dialog with a pinned count of two](/docs/transcribe/transcribe-speakers.png)\n\n**Sources**\n\nVidBee can show:\n\n- **Video captions** pulled with the download, including per-language and auto-caption tracks\n- **AI transcript** from local speech-to-text\n\nWhen both exist, use the source switch in the header. The sparkle icon is local ASR. The captions icon is a subtitle track.\n\n**Accuracy and models**\n\nPick a local model that fits this computer: Tiny for speed, Small or Base for typical machines, larger models when you need more accuracy. Playback stays in sync with the text — click a line to hear that moment.\n\n**Not happy with this transcript?** opens the model picker, downloads a larger model if needed, and re-runs recognition. The current transcript is kept as history. You can leave the page while it runs.\n\nIf the result is **No speech**, use **Transcribe anyway** when you think the detector was wrong (quiet voice, mixed music).\n\n## A local transcription check\n\nIn a development build on September 30, 2026, we imported a new 12-second video made from our own spoken text, with no subtitle track. A cached local model produced three timed segments. It recognized “find the exact moment,” but rendered the name VidBee as “VITB” and “spoken” as “spokane.” Read the transcript against the recording before sharing it.\n\nSearching for “moment” found the passage. Clicking that word moved playback to about 6 seconds. TXT and Markdown exports contained the same text shown in their previews. This check used a locally generated recording and an already installed model; it did not test the first model download, every language, or every export style.\n\n## Browser transcripts\n\nInstall the [VidBee Transcript](https://chromewebstore.google.com/detail/vidbee-transcript/kpelcaehdkgleenlldpipjpoopnacehk) extension to read captions in a Chrome or Edge side panel while the video plays. Search the transcript, follow playback, jump to a timestamp, copy text, and export TXT, SRT, or WebVTT.\n\nYouTube and Bilibili work in the page without Desktop. Desktop-assisted caption fetching and Overview require a compatible desktop build. The official v2.1.0 release predates the new Transcript/Overview bridge; do not assume those bridge features work with that release. This sidebar does not run local speech-to-text; for that, download or import the file and transcribe it here.\n\n## Languages\n\nWhisper-family models cover **100+ languages** and auto-detect what is spoken. You do not have to set a language first.\n\nOther families trade breadth for strength:\n\n- **SenseVoice** — CJK + English, including Cantonese\n- **Parakeet** — English-first\n- **Qwen3-ASR** — another local model option; check its language and hardware notes in Settings\n\n**Settings → Transcription** lists size, language notes, and a recommendation for this PC (OS, GPU, RAM, cores, UI language).\n\n## Export\n\n**Export** previews the current text, then copies it or saves a file.\n\nStyles:\n\n- **Transcript** — readable prose\n- **Subtitles** — cue list (SRT-style timing)\n- **Segments** — one block per timed span\n- **Whisper** — speaker-aware dump\n- **Video + Subs** — mux or burn captions into a new video\n\nText formats are `.txt` and `.md`. Options include grouping (**None**, **Words**, **Sentences**) and **Show timestamp**.\n\n![Export preview with Transcript style, .txt, and timestamps](/docs/transcribe/transcribe-export.png)\n\nFor **Video + Subs**:\n\n- **Soft** — mux a subtitle track. Players can turn captions on or off. Fast, no quality loss\n- **Hard** — burn captions into the picture. Re-encodes the video; captions cannot be turned off\n\nAudio-only files export text, not a video. You can cancel a long video export.\n\n## Transcription settings\n\n**Settings → Transcription**\n\n- **Transcribe after download**\n- **Maximum number of active transcripts**\n- Model catalog with size, language strength, and a recommendation for this PC (OS, GPU, RAM, cores, UI language)\n\nDownload, use, or delete a model without affecting the others. Language coverage is in [Languages](#languages).\n\n![Transcription settings with auto-transcribe and installed ASR models](/docs/transcribe/transcribe-settings.png)\n\n**Settings → Advanced → Download source** switches GitHub vs China (ModelScope) mirrors when model downloads are slow or blocked.\n\n## Privacy\n\nTranscription is built for files that should not leave the machine.\n\n- **On-device speech** — local models do the recognition. VidBee does not upload audio for speech-to-text.\n- **Offline** — after models are on disk, you can transcribe without a network.\n- **Local files** — media and transcripts stay in folders you control.\n- **AI is separate** — [AI prompts](/docs/ai-prompts/) send *transcript text* only to the provider you enable. Ollama and LM Studio keep that step local too. API keys stay in the app.\n\nFrom a finished transcript you can run those prompts for summaries, FAQs, and other views of the same text."
+  },
+  {
+    "slug": "ai-prompts",
+    "shortTitle": "AI Prompts",
+    "title": "VidBee AI Prompts: Summarize Transcripts",
+    "description": "Run built-in or custom AI prompts on VidBee transcripts. Summarize episodes, extract stats, write FAQs, and keep provider API keys on your device.",
+    "canonical": "https://vidbee.org/docs/ai-prompts/",
+    "categoryId": "features",
+    "order": 4,
+    "headings": [
+      {
+        "id": "core-features",
+        "level": 2,
+        "text": "Core features"
+      },
+      {
+        "id": "built-in-prompts",
+        "level": 2,
+        "text": "Built-in prompts"
+      },
+      {
+        "id": "run-a-prompt-on-a-transcript",
+        "level": 2,
+        "text": "Run a prompt on a transcript"
+      },
+      {
+        "id": "providers",
+        "level": 2,
+        "text": "Providers"
+      },
+      {
+        "id": "edit-the-prompt-list",
+        "level": 2,
+        "text": "Edit the prompt list"
+      }
+    ],
+    "markdown": "# VidBee AI Prompts: Summarize Transcripts\n\nAI prompts read a [transcript](/docs/transcribe/) and return Markdown you can copy or share. VidBee sends the **text** to the provider you configure — OpenAI, Anthropic, Google, xAI, Groq, Deepseek, OpenRouter, Azure, Hugging Face, local Ollama or LM Studio, or a custom OpenAI-compatible endpoint. Media files stay on this computer. API keys stay in the app and are not uploaded to VidBee.\n\nWrite a **custom prompt** once, save it, and run the same workflow on any transcript. Built-in prompts cover the jobs people repeat most (summary, FAQ, stats, translation, mind map).\n\n## Core features\n\n- **Built-in prompts** — summary, FAQ, stats, translation, mind map, grammar, paraphrase\n- **Custom prompts** — write once, save it, run it on any transcript\n- **Many providers** — OpenAI, Anthropic, Google, xAI, Groq, OpenRouter, local Ollama / LM Studio, or a custom endpoint\n- **Text only** — media stays local; API keys stay in the app\n- **Copy and share** — Markdown, or a share image\n- **Background runs** — leaving the page does not abort the job\n\n![Bullet Points prompt result next to the transcript](/docs/ai-prompts/ai-prompt-result.png)\n\n## Built-in prompts\n\nThese ship with VidBee. Titles in the UI follow the interface language.\n\n- **Bullet Points** — scannable summary grouped by theme\n- **Improve Grammar & Punctuation** — cleaned prose, same meaning, no new claims\n- **Generate FAQ** — questions and answers grounded only in the transcript\n- **Extract Statistics** — numbers, dates, amounts, and rates (list + table)\n- **Paraphrase Content** — a shorter rewrite in the same language\n- **Create a mindmap** — one Mermaid `mindmap` of the topics\n- **Translate** — into the current interface language (`{{uiLanguage}}` is replaced before send)\n\nEach preset asks the model to skip preambles and keep list markers on the same line as the item.\n\n## Run a prompt on a transcript\n\n1. Finish a transcript (captions or local ASR). Empty or “no speech” files cannot run a prompt until there is text — use **Transcribe anyway** if needed.\n2. Connect a provider in **Settings → Providers** and click **Use** on it.\n3. Open the transcript. Caption tabs sit next to prompt tabs. Extra prompts hide under **All prompts**.\n4. Click a prompt such as **Bullet Points**. VidBee starts it automatically the first time.\n\nWhile it runs:\n\n- **Thinking** shows model reasoning when the provider sends it, with elapsed seconds\n- **Stop** aborts the stream without leaving the page\n- **Run again** regenerates\n- **Copy** copies the Markdown\n- **Share image** renders a card (title, cover, prompt result) you can download, copy, or send through the system share sheet\n\nThe run lives in the main process. Leaving the page does not abort it. Come back to the same transcript and tab to read the result.\n\n**Settings → Advanced → Share watermark** adds the original title, author, and VidBee branding on share images.\n\nIf something fails, the pane explains what to do (missing provider, bad API key, empty model ID, network, empty output) and links to **Open provider settings**.\n\n## Providers\n\n**Settings → Providers** is the catalog of services VidBee can call. Use the one you already trust, or keep the step fully local. API keys never leave this computer.\n\n| Provider | Typical use |\n| --- | --- |\n| OpenAI, Anthropic, Google, xAI, Groq, Deepseek, OpenRouter, Azure, Hugging Face | Cloud APIs with a key |\n| Ollama, LM Studio | Local models, no key required |\n| Custom | Any OpenAI-compatible `/v1` endpoint and your own base URL |\n\nFor a preset, you usually enter **API key** and **Model ID**. Custom also asks for **Base URL**. **Test connection** sends a short ping and shows a reply preview before you save. **Use** makes that provider the one transcript prompts call. You can edit or remove a provider later.\n\n![Providers page with OpenAI in use and cloud and local catalogs](/docs/ai-prompts/ai-providers.png)\n\n## Edit the prompt list\n\n![Settings page listing built-in transcript prompts](/docs/ai-prompts/ai-prompts-settings.png)\n\n**Settings → Prompts** is the catalog.\n\n- Toggle a prompt to hide it from transcript tabs\n- **Edit** changes title, icon, and instructions\n- **Add prompt** creates a custom workflow you can reuse on every transcript\n- **Restore defaults** re-inserts missing built-ins without wiping custom prompts\n- The editor can **Run** against a built-in sample transcript so you can check the wording before you use it on real files\n\n![Edit prompt dialog with icon, title, instructions, and sample run](/docs/ai-prompts/ai-prompt-edit.png)\n\nPrompt text can include `{{uiLanguage}}`. VidBee replaces that token with the current interface language name (for example `English` or `中文`) before the request is sent."
+  },
+  {
+    "slug": "rss",
+    "shortTitle": "Subscriptions & RSS",
+    "title": "VidBee Subscriptions: Auto-Queue Channels",
+    "description": "Subscribe to channels and podcasts in VidBee to auto-queue new videos. Covers pod.link, RSSHub instances, filters, latest-only mode, and common fixes.",
+    "canonical": "https://vidbee.org/docs/rss/",
+    "categoryId": "features",
+    "order": 5,
+    "headings": [
+      {
+        "id": "core-features",
+        "level": 2,
+        "text": "Core features"
+      },
+      {
+        "id": "add-a-subscription",
+        "level": 2,
+        "text": "Add a subscription"
+      },
+      {
+        "id": "manage-a-feed",
+        "level": 2,
+        "text": "Manage a feed"
+      },
+      {
+        "id": "get-a-feed-url",
+        "level": 2,
+        "text": "Get a feed URL"
+      },
+      {
+        "id": "find-a-podcast-feed-with-podlink",
+        "level": 3,
+        "text": "Find a podcast feed with Podlink"
+      },
+      {
+        "id": "rsshub-instances",
+        "level": 3,
+        "text": "RSSHub instances"
+      },
+      {
+        "id": "troubleshooting",
+        "level": 2,
+        "text": "Troubleshooting"
+      }
+    ],
+    "markdown": "# VidBee Subscriptions: Auto-Queue Channels\n\nSubscriptions watch a feed and queue new items for [download](/docs/download/) while VidBee is running. Use them for channels, playlists, podcasts, or any creator who publishes on a schedule. Each subscription can have its own folder, filename template, keyword filter, and auto-download rules.\n\n## Core features\n\n- **Auto-queue** — new items go to Downloads while VidBee is running\n- **Per-feed rules** — folder, keywords, tags, filename template\n- **Latest-only** — skip the backlog and take the newest unseen item\n- **Podcasts** — look up the host RSS with [pod.link](https://pod.link/)\n- **RSSHub** — generate a feed when the site has no public one\n- **Manual queue** — add a skipped item later\n\n![Subscriptions page with channel avatars and queued feed items](/docs/rss/rss-overview.png)\n\nAvatars across the top are your feeds. The green/gray/red dot is status (**Up to date**, **Checking**, **Idle**, **Failed**). Hover an avatar for last checked time and the latest error if a fetch failed. Items below belong to the selected feed.\n\n**Queued** means VidBee already added that item to Downloads. **Not queued** is waiting, was filtered out, or **Auto download** is off. A tooltip on the badge shows the live download status (pending, downloading, completed, failed) when the item is in the queue.\n\n## Add a subscription\n\n1. Open **Subscriptions** in the sidebar.\n2. Click **Add subscription**.\n3. Paste a feed URL. After a short pause VidBee **detects** the platform (YouTube, Bilibili, or custom) and shows the resolved feed.\n4. Optional: set a **Custom directory** (Browse). The default is `Downloads/Subscriptions`.\n5. **Auto download** (on by default) queues matching items without extra clicks.\n6. **Download only the latest video** skips backlog and takes the newest unseen item.\n7. Open **Advanced Options** for:\n- **Keyword filter** (comma-separated). Only titles that match at least one keyword queue.\n- **Auto tags** stored on queued downloads.\n- **Custom filename template** (yt-dlp-style placeholders). Subscription templates override the global filename style.\n8. Click **Add**. VidBee starts an immediate refresh so the first batch appears without waiting for the next timer.\n\n![Add subscription dialog with a YouTube feed URL](/docs/rss/rss-add-dialog.png)\n\n![Add subscription advanced options: keyword filter, auto tags, and filename template](/docs/rss/rss-add-advanced.png)\n\nNew subscriptions pick up **Download only the latest video** from **Settings** if you changed that default.\n\n## Manage a feed\n\nRight-click an avatar:\n\n- **Refresh** — fetch the feed now\n- **Edit** — change directory, auto download, latest-only, keywords, tags, template\n- **Enable / Disable** — a disabled feed stays in the list but is not checked\n- **Remove** — drop the subscription (already downloaded files stay on disk)\n\n![Channel avatar context menu: Refresh, Edit, Disable, Remove](/docs/rss/rss-context-menu.png)\n\nOn a feed item:\n\n- Open the video in the browser\n- **Add to download queue** if it was not auto-queued (keyword miss, auto download off, or latest-only skipped it)\n\n![Feed item menu: add to download queue or open in browser](/docs/rss/rss-item-menu.png)\n\nQueued items use your normal [download](/docs/download/) settings: one-click quality, container, cookies, concurrency. They show a **Subscription** badge on the home list.\n\n## Get a feed URL\n\nIf you already have an RSS or Atom link, paste it. YouTube channel feeds look like:\n\n```\nhttps://www.youtube.com/feeds/videos.xml?channel_id=UCxxxxxxxxxxxxxxxxxx\n```\n\nYou can often paste the **channel or profile page** instead; VidBee resolves it to a feed when the platform is known.\n\n### Find a podcast feed with Podlink\n\nMost podcasts do not publish an obvious RSS URL. [Podlink](https://pod.link/) looks up a show by name (or by an existing feed URL) and copies the **host’s real RSS feed**.\n\n1. Open [pod.link](https://pod.link/).\n2. Click **Search for your podcast**.\n3. Type the show name. You can also paste a feed URL if you already have one.\n4. Open the show page.\n5. Click **⋯** → **Copy RSS Feed**.\n6. In VidBee, click **Add subscription** and paste that copied URL.\n\n![Podlink search: look up a show by name or feed URL](/docs/rss/pod-link-search.png)\n\n![Show page menu with Copy RSS Feed](/docs/rss/pod-link-copy-rss.png)\n\nThe copied URL is the host feed (for example `https://feeds.simplecast.com/...`), not `https://pod.link/thedaily`. A Podlink page is HTML. VidBee needs RSS or Atom XML, so pasting the page URL fails with **Feed URL invalid**.\n\nPodcast episodes are audio. Set [download](/docs/download/) to **Audio** (or turn on one-click with audio as the default type) so queued episodes save as M4A/MP3 instead of video. **Download only the latest video** still means the newest episode.\n\nFor sites without a public feed, generate one with **RSSHub**:\n\n1. Open the [RSSHub routes documentation](https://docs.rsshub.app/routes/).\n2. Pick the platform (YouTube, X, and others).\n3. Fill in the route parameters and copy the feed URL.\n\n### RSSHub instances\n\nMany examples use `rsshub.app`, but the official instance is behind Cloudflare and VidBee cannot read it. Use:\n\n- A **self-hosted RSSHub** you control\n- A **public instance** from the [RSSHub instances guide](https://docs.rsshub.app/guide/instances)\n- Another community instance you can reach\n\nPick one that responds from your network. The in-app **Open RSSHub Documentation** card links to the same guide.\n\n## Troubleshooting\n\n- **Feed URL invalid**: Open the URL in a browser. It should return RSS or Atom XML, not an HTML challenge page. A `https://pod.link/...` show page is HTML — copy the feed with **⋯ → Copy RSS Feed** instead.\n- **Duplicate feed**: Each feed URL can only be subscribed once.\n- **No new downloads**: Confirm the subscription is **enabled**, **Auto download** is on, the feed has new items, and the keyword filter still matches.\n- **Only one file appears**: **Download only the latest video** queues the newest unseen item, not the whole backlog. Turn it off and refresh to pick up more (items already seen stay skipped).\n- **Failed status**: Hover the avatar for `lastError`. If the host is `rsshub.app`, switch instance. If the site needs a login, configure [cookies](/docs/cookies/) so queued downloads can finish.\n- **Item already queued**: Refresh will not duplicate a URL that is already in Downloads."
+  },
+  {
+    "slug": "formats",
+    "shortTitle": "Formats & Containers",
+    "title": "VidBee Formats: MP4, MKV, WebM, and Auto",
+    "description": "Choose Auto, MP4, MKV, WebM, or Original containers in VidBee. See remux trade-offs, when MP4 falls back to MKV, and where to change the one-click setting.",
+    "canonical": "https://vidbee.org/docs/formats/",
+    "categoryId": "setup",
+    "order": 6,
+    "headings": [
+      {
+        "id": "container-options",
+        "level": 2,
+        "text": "Container options"
+      },
+      {
+        "id": "audio-downloads",
+        "level": 2,
+        "text": "Audio downloads"
+      },
+      {
+        "id": "where-the-setting-lives",
+        "level": 2,
+        "text": "Where the setting lives"
+      },
+      {
+        "id": "when-mp4-still-ends-up-as-mkv",
+        "level": 2,
+        "text": "When MP4 still ends up as MKV"
+      }
+    ],
+    "markdown": "# VidBee Formats: MP4, MKV, WebM, and Auto\n\nVidBee saves merged video downloads as MP4 by default and falls back to MKV when codecs aren't compatible. You can override this from **Settings → One-Click Download → Container**.\n\n## Container options\n\n| Option | yt-dlp behavior | When to choose |\n|---|---|---|\n| **Auto (MP4/MKV)** | `--merge-output-format mp4/mkv` — prefer MP4, fall back to MKV when codecs cannot be muxed into MP4. | Default. Maximizes compatibility while avoiding mux failures (e.g. HEVC + Hi-Res audio on bilibili, WebM fragments on YouTube). |\n| **MP4** | `--merge-output-format mp4 --remux-video mp4` | You need MP4 specifically (most compatible with QuickTime, iOS, social uploads). May fail on streams whose codecs MP4 cannot carry — switch back to **Auto** if you hit a `Conversion failed` error. |\n| **MKV** | `--merge-output-format mkv --remux-video mkv` | Most permissive container. Carries any codec yt-dlp can deliver. |\n| **WebM** | `--merge-output-format webm --remux-video webm` | Smallest files for VP9/AV1 + Opus streams from YouTube. Will fail when remote sources are AAC/H.264 only. |\n| **Original (yt-dlp default)** | No `--merge-output-format` flag. | You want yt-dlp's built-in defaults (MKV when merging, source extension when single-stream). |\n\n## Audio downloads\n\nContainer selection only applies to **video** downloads. One-click audio downloads continue to use the platform's preferred audio container (typically M4A/MP3/Opus).\n\n## Where the setting lives\n\n- **Desktop**: Settings → General → One-Click Download card → Container.\n- **Web**: Settings page → One-Click Download → Container.\n\nThe setting is persisted instantly and applied to both manual one-click downloads and subscription downloads.\n\n## When MP4 still ends up as MKV\n\nWhen **Auto** is selected and the source codec/audio combination cannot be muxed into MP4, yt-dlp writes an MKV file with the original codecs to avoid quality loss. To force MP4 anyway, switch the container to **MP4**; the download will fail with a clear codec error if it can't be muxed, instead of silently choosing MKV.\n\nIf you need MP4 from a non-MP4 source without losing the download, the alternative is to re-encode (slow, lossy). VidBee currently uses remux only — re-encoding is intentionally not exposed."
+  },
+  {
+    "slug": "cookies",
+    "shortTitle": "Cookies",
+    "title": "Set Up Cookies with the VidBee Browser Extension",
+    "description": "Set up cookies in VidBee with the official browser extension. Use live browser sessions for downloads, check connection status, and explore manual options.",
+    "canonical": "https://vidbee.org/docs/cookies/",
+    "categoryId": "setup",
+    "order": 7,
+    "headings": [
+      {
+        "id": "recommended-install-the-vidbee-browser-extension",
+        "level": 2,
+        "text": "Recommended: Install the VidBee browser extension"
+      },
+      {
+        "id": "when-you-need-cookies",
+        "level": 2,
+        "text": "When you need cookies"
+      },
+      {
+        "id": "other-ways-to-provide-cookies",
+        "level": 2,
+        "text": "Other ways to provide cookies"
+      },
+      {
+        "id": "read-cookies-directly-from-a-browser-profile",
+        "level": 3,
+        "text": "Read cookies directly from a browser profile"
+      },
+      {
+        "id": "import-a-cookies-file",
+        "level": 3,
+        "text": "Import a cookies file"
+      },
+      {
+        "id": "recommendations",
+        "level": 2,
+        "text": "Recommendations"
+      },
+      {
+        "id": "troubleshooting",
+        "level": 2,
+        "text": "Troubleshooting"
+      },
+      {
+        "id": "vidbee-browser-extension",
+        "level": 3,
+        "text": "VidBee browser extension"
+      },
+      {
+        "id": "direct-browser-profile-reading",
+        "level": 3,
+        "text": "Direct browser-profile reading"
+      },
+      {
+        "id": "cookies-file-import",
+        "level": 3,
+        "text": "Cookies file import"
+      },
+      {
+        "id": "learn-more",
+        "level": 2,
+        "text": "Learn more"
+      },
+      {
+        "id": "privacy-and-security",
+        "level": 2,
+        "text": "Privacy and security"
+      }
+    ],
+    "markdown": "# Set Up Cookies with the VidBee Browser Extension\n\n**Install the official VidBee browser extension first.** This is the recommended way to use your browser's signed-in session for downloads in VidBee Desktop. The extension supplies current cookies from the connected browser for each download.\n\n## Recommended: Install the VidBee browser extension\n\n**[Install the VidBee extension for Chrome and Edge](https://chromewebstore.google.com/detail/kpelcaehdkgleenlldpipjpoopnacehk)**\n\n1. Install the official VidBee extension from the Chrome Web Store. Edge can install it from the same link.\n2. Open VidBee Desktop and keep both the app and your browser running.\n3. Sign in to the video site in that same browser.\n4. Open **VidBee → Settings → Cookies**. Check that **Browser extension** shows **Connected**. The cookie status shows **Ready** when a supported signed-in session is available.\n5. Return to the home page and start your download. VidBee requests cookies from the connected browser automatically.\n\n> **Already connected?** You can leave **Select browser to use cookies from** set to **None** and leave **Cookies file** empty. Those fields are for the manual alternatives below. You do not need to export a cookies file when using the VidBee extension.\n\nKeep using your browser normally. If your session expires, sign in again in the connected browser and retry the download.\n\n## When you need cookies\n\n- Content that requires an account to view or download.\n- Age-gated pages that your signed-in account can access.\n- Private links or lists visible only to signed-in users.\n- “Sign in to confirm you’re not a bot” or similar verification prompts.\n\nIf a download asks you to sign in, try the VidBee extension first. Your account must be able to access the content in the connected browser.\n\n![Error message prompting to sign in](/docs/cookies/cookies-error-sign-in.png)\n\n## Other ways to provide cookies\n\nIf you cannot use the VidBee extension, you can configure one of these manual sources.\n\n### Read cookies directly from a browser profile\n\nIn **Settings → Cookies**, select your browser. VidBee will try to detect the browser profile path automatically. You can also enter the profile path manually.\n\n![Select browser for cookies](/docs/cookies/cookies-settings-select-browser.png)\n\n**Supported browsers (platform dependent):**\n\n- **Windows: Firefox only for direct browser-profile reading.** Chrome and Edge users should use the recommended VidBee extension above.\n- macOS: All browsers supported.\n- Linux: All browsers supported.\n\n**Steps:**\n\n1. Sign in to the site in your browser first.\n2. Open VidBee → Settings → Cookies.\n3. Select a browser and confirm the profile path.\n4. Go back and start the download again.\n\nIf detection fails or the path is invalid, manually choose the actual browser profile directory.\nOn Windows, use the VidBee extension for Chrome or Edge. If the extension is unavailable, you can import a cookies file instead.\n\n### Import a cookies file\n\nUse a cookies file when the VidBee extension and direct browser-profile reading are unavailable. Files contain a snapshot of your cookies and may need to be exported again when your login session changes.\n\n![Cookies file settings](/docs/cookies-file.png)\n\n**Steps:**\n\n1. **Install a cookies file export tool**\n\n   These third-party extensions export files for this manual method:\n- **Chrome/Edge:** [Get cookies.txt LOCALLY](https://chrome.google.com/webstore/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc)\n- **Firefox:** [cookies.txt](https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/)\n\n   > For the recommended live browser connection, use the official **VidBee extension** at the top of this guide. These tools are only for exporting a `cookies.txt` file.\n\n2. **Export your cookies**\n\n   Click the export button in the extension and choose where to save the file. The extension will automatically export the cookies in **Netscape format**.\n\n3. **Import to VidBee**\n\n   - Open VidBee → Settings → Cookies → Cookies file\n   - Click Select file and choose the exported cookies file\n   - Retry your download when done\n\n4. **Remove the cookies file**\n\n   Click Clear to disable it anytime.\n\n## Recommendations\n\n- Use the official VidBee extension as your first choice.\n- Keep VidBee Desktop and the connected browser running while downloading.\n- Use direct browser-profile reading or a cookies file when the VidBee extension is unavailable.\n- Cookies files expire. Re-export when your account state changes.\n\n## Troubleshooting\n\n### VidBee browser extension\n\n- **Not connected**: Keep VidBee Desktop and your browser open. Confirm that you installed the official VidBee extension, open it again, and recheck **Settings → Cookies → Browser extension**.\n- **Connected, but the download asks for login**: Sign in to the site in the connected browser and retry. Confirm that your account can open the requested content.\n- **The manual browser selector says None**: This is normal when the extension shows **Connected**. You can use the extension without selecting a browser profile or importing a file.\n\n### Direct browser-profile reading\n\n- **Profile path is invalid**: Ensure the folder exists and points to the real browser profile directory.\n- **Browser read failed**: Prefer the VidBee extension. If you need to keep using direct profile reading, close the browser and retry, or import a cookies file.\n\n### Cookies file import\n\n- **Still asks for login**: Verify your browser is signed into the account. If signed in, ensure the exported cookies file is complete and properly formatted.\n- **Export extension not working**: Make sure you installed the recommended extension version. Some outdated or unauthorized versions may not work properly.\n- **Cookies file expired**: If unused for a long time, your login session may have expired. Sign in again in your browser and export a new cookies file.\n- **HTTP Error 400**: This usually indicates a file format issue. Ensure the file is in standard Netscape format with correct encoding.\n\n## Learn more\n\n- [yt-dlp cookies FAQ](https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp)\n\n## Privacy and security\n\nCookies are equivalent to your login session. Keep them private and never share or upload them. If you suspect leakage, sign out and change your password."
+  },
+  {
+    "slug": "protocol",
+    "shortTitle": "vidbee:// Protocol",
+    "title": "vidbee:// Protocol: Open Downloads from URLs",
+    "description": "Trigger VidBee downloads from the browser with the vidbee:// URL protocol. See the format, HTML and JavaScript examples, and how to fix protocol link issues.",
+    "canonical": "https://vidbee.org/docs/protocol/",
+    "categoryId": "setup",
+    "order": 8,
+    "headings": [
+      {
+        "id": "basic-usage",
+        "level": 2,
+        "text": "Basic Usage"
+      },
+      {
+        "id": "protocol-format",
+        "level": 3,
+        "text": "Protocol Format"
+      },
+      {
+        "id": "example",
+        "level": 3,
+        "text": "Example"
+      },
+      {
+        "id": "opening-vidbee",
+        "level": 2,
+        "text": "Opening VidBee"
+      },
+      {
+        "id": "use-cases",
+        "level": 2,
+        "text": "Use Cases"
+      },
+      {
+        "id": "custom-browser-button",
+        "level": 3,
+        "text": "Custom browser button"
+      },
+      {
+        "id": "userscript-integration",
+        "level": 3,
+        "text": "Userscript Integration"
+      },
+      {
+        "id": "web-pages",
+        "level": 3,
+        "text": "Web Pages"
+      },
+      {
+        "id": "playlist-support",
+        "level": 2,
+        "text": "Playlist Support"
+      },
+      {
+        "id": "example",
+        "level": 3,
+        "text": "Example"
+      },
+      {
+        "id": "how-it-works",
+        "level": 2,
+        "text": "How It Works"
+      },
+      {
+        "id": "browser-compatibility",
+        "level": 2,
+        "text": "Browser Compatibility"
+      },
+      {
+        "id": "security-notes",
+        "level": 2,
+        "text": "Security Notes"
+      },
+      {
+        "id": "troubleshooting",
+        "level": 2,
+        "text": "Troubleshooting"
+      },
+      {
+        "id": "protocol-not-working",
+        "level": 3,
+        "text": "Protocol Not Working"
+      },
+      {
+        "id": "app-opens-but-doesnt-download",
+        "level": 3,
+        "text": "App Opens But Doesn't Download"
+      }
+    ],
+    "markdown": "# vidbee:// Protocol: Open Downloads from URLs\n\nVidBee registers a custom URL protocol (`vidbee://`) that allows you to trigger downloads directly from web browsers, browser extensions, or userscripts.\n\n## Basic Usage\n\nThe `vidbee://` protocol can be used to open VidBee and automatically start downloading videos.\n\n### Protocol Format\n\n```\nvidbee://download?url=<encoded-video-url>\n```\n\n**Parameters:**\n- `url` (required): The video URL to download, must be URL-encoded\n\n### Example\n\nTo download a YouTube video:\n\n```html\n<a href=\"vidbee://download?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ\">\n  Download with VidBee\n</a>\n```\n\nOr in JavaScript:\n\n```javascript\nconst videoUrl = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'\nconst vidbeeUrl = `vidbee://download?url=${encodeURIComponent(videoUrl)}`\nwindow.location.href = vidbeeUrl\n```\n\n## Opening VidBee\n\nTo simply open the VidBee app without starting a download:\n\n```\nvidbee://\n```\n\n## Use Cases\n\n### Custom browser button\n\nThe VidBee Transcript extension reads captions in a side panel. It does not start downloads over `vidbee://`. Use a userscript or a custom link to send a page URL to Desktop:\n\n```javascript\nconst currentUrl = window.location.href\nconst deepLink = `vidbee://download?url=${encodeURIComponent(currentUrl)}`\nwindow.location.href = deepLink\n```\n\n### Userscript Integration\n\nThe VidBee userscript adds quick download buttons to supported video sites:\n\n```javascript\n// Single click triggers download via protocol\nconst vidbeeUrl = `vidbee://download?url=${encodeURIComponent(videoUrl)}`\nwindow.location.href = vidbeeUrl\n```\n\n### Web Pages\n\nYou can add direct download links to your web pages:\n\n```html\n<!-- Simple link -->\n<a href=\"vidbee://download?url=https%3A%2F%2Fexample.com%2Fvideo\">\n  Download with VidBee\n</a>\n\n<!-- Button with JavaScript -->\n<button onclick=\"openInVidBee('https://example.com/video')\">\n  Quick Download\n</button>\n\n<script>\nfunction openInVidBee(url) {\n  const vidbeeUrl = `vidbee://download?url=${encodeURIComponent(url)}`\n  window.location.href = vidbeeUrl\n}\n</script>\n```\n\n## Playlist Support\n\nTo download an entire playlist:\n\n```\nvidbee://download?url=<encoded-playlist-url>&type=playlist\n```\n\n**Parameters:**\n- `url` (required): The playlist URL, must be URL-encoded\n- `type`: Set to `playlist` to download all videos in the playlist\n\n### Example\n\n```javascript\nconst playlistUrl = 'https://www.youtube.com/playlist?list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf'\nconst vidbeeUrl = `vidbee://download?url=${encodeURIComponent(playlistUrl)}&type=playlist`\nwindow.location.href = vidbeeUrl\n```\n\n## How It Works\n\n1. **Protocol Registration**: VidBee registers as the handler for the `vidbee://` protocol during installation\n2. **URL Parsing**: When a `vidbee://download?url=...` link is clicked, the OS launches VidBee\n3. **Queue Processing**: VidBee extracts the video URL and adds it to the download queue\n4. **Auto-start**: The download begins automatically if the app is configured for auto-download\n\n## Browser Compatibility\n\nThe `vidbee://` protocol works across all major browsers:\n- Chrome/Edge/Brave\n- Firefox\n- Safari\n\n## Security Notes\n\n- Only URLs starting with `vidbee://` will trigger the app\n- The app validates the URL format before processing\n- Malformed URLs are ignored with a warning in the logs\n\n## Troubleshooting\n\n### Protocol Not Working\n\nIf clicking `vidbee://` links doesn't open VidBee:\n\n1. **Check installation**: Ensure VidBee is properly installed\n2. **Reinstall**: Try reinstalling VidBee to re-register the protocol\n3. **OS permissions**: On macOS, check System Settings > Privacy & Security for any blocks\n4. **Browser settings**: Some browsers may require you to allow the protocol on first use\n\n### App Opens But Doesn't Download\n\nIf VidBee opens but the download doesn't start:\n\n1. **Check URL encoding**: Ensure the video URL is properly encoded with `encodeURIComponent()`\n2. **Check logs**: Open the app and check the developer console for errors\n3. **Supported sites**: Verify the URL is from a [supported site](https://vidbee.org/supported-sites/)"
+  },
+  {
+    "slug": "faq",
+    "shortTitle": "FAQ & Troubleshooting",
+    "title": "VidBee FAQ, Troubleshooting, and Setup Help",
+    "description": "Get quick answers for VidBee downloads, cookies, subscriptions, protocol links, slow speeds, and common errors so your downloads keep working without extra setup.",
+    "canonical": "https://vidbee.org/docs/faq/",
+    "categoryId": "setup",
+    "order": 9,
+    "headings": [
+      {
+        "id": "what-if-a-download-fails-or-shows-an-error",
+        "level": 2,
+        "text": "What if a download fails or shows an error?"
+      },
+      {
+        "id": "why-does-the-same-link-sometimes-work-and-sometimes-fail",
+        "level": 2,
+        "text": "Why does the same link sometimes work and sometimes fail?"
+      },
+      {
+        "id": "which-sites-are-supported",
+        "level": 2,
+        "text": "Which sites are supported?"
+      },
+      {
+        "id": "why-does-vidbee-ask-me-to-sign-in-or-confirm-i-am-not-a-bot",
+        "level": 2,
+        "text": "Why does VidBee ask me to sign in or confirm I am not a bot?"
+      },
+      {
+        "id": "why-does-a-subscription-save-but-not-queue-new-downloads",
+        "level": 2,
+        "text": "Why does a subscription save but not queue new downloads?"
+      },
+      {
+        "id": "why-does-vidbee-open-from-the-browser-but-not-start-the-download",
+        "level": 2,
+        "text": "Why does VidBee open from the browser but not start the download?"
+      },
+      {
+        "id": "why-do-some-facebook-x-or-vimeo-links-fail-even-when-other-links-work",
+        "level": 2,
+        "text": "Why do some Facebook, X, or Vimeo links fail even when other links work?"
+      },
+      {
+        "id": "what-does-the-channel-is-not-currently-live-or-no-video-could-be-found-mean",
+        "level": 2,
+        "text": "What does “The channel is not currently live” or “No video could be found” mean?"
+      },
+      {
+        "id": "why-is-the-download-speed-slow",
+        "level": 2,
+        "text": "Why is the download speed slow?"
+      },
+      {
+        "id": "macos-says-file-is-damaged",
+        "level": 2,
+        "text": "macOS says “file is damaged”"
+      }
+    ],
+    "markdown": "# VidBee FAQ, Troubleshooting, and Setup Help\n\n## What if a download fails or shows an error?\n\n- Confirm the link is valid and opens in your browser.\n- Update VidBee to the latest version and retry.\n- If the content requires login or age verification, [install the VidBee browser extension first](/docs/cookies/).\n\n![Error message prompting to sign in](/docs/cookies/cookies-error-sign-in.png)\n\n## Why does the same link sometimes work and sometimes fail?\n\nSome sites frequently change page structure or limit request rates. Suggested steps:\n\n- Make sure VidBee is up to date.\n- Reduce the number of concurrent downloads.\n- [Use the VidBee browser extension to provide your signed-in cookies when needed.](/docs/cookies/)\n\n## Which sites are supported?\n\nVidBee uses the yt-dlp extractor system and supports many sites. Try the download first; if it fails, submit feedback with the link and error details.\n\n## Why does VidBee ask me to sign in or confirm I am not a bot?\n\nSome sites only allow downloads from signed-in sessions, or they show verification prompts before serving media files.\n\n- If the page opens normally only when you are signed in, use [cookies](/docs/cookies/).\n- If the content is age-gated, private, subscriber-only, or region-limited, cookies are usually required.\n- If the site still blocks the request after cookies, the site may be rate-limiting or changing its anti-bot rules.\n\n## Why does a subscription save but not queue new downloads?\n\nCheck these items first:\n\n- Confirm the feed URL opens in your browser and returns RSS or Atom XML.\n- If you are using `rsshub.app`, switch to a public or self-hosted RSSHub instance. The official instance is protected by Cloudflare and VidBee cannot read it directly.\n- Make sure the subscription is enabled.\n- Review any keyword filter. If no new item matches, nothing will queue.\n- If **Download only the latest video** is enabled, VidBee will only queue the newest unseen item.\n\nFor setup details, see [Subscriptions](/docs/rss/).\n\n## Why does VidBee open from the browser but not start the download?\n\nThis usually means the `vidbee://` link was opened, but the page URL did not reach VidBee in the expected format.\n\n- Make sure the browser allowed the external app prompt.\n- Confirm the page or extension is passing a URL-encoded video link.\n- If you are testing manually, use the format from the [protocol guide](/docs/protocol/).\n- Retry after updating VidBee, because older builds may not match the latest browser behavior.\n\n## Why do some Facebook, X, or Vimeo links fail even when other links work?\n\nThese sites change frequently and often apply account, region, IP, or anti-bot checks per video.\n\n- Retry with the latest VidBee version first.\n- If the content is account-bound, use [cookies](/docs/cookies/).\n- If the error mentions login, age, region, or account verification, the site is limiting access to that item.\n- If a site-specific parser breaks upstream, send feedback with the exact link and error text so it can be reviewed faster.\n\n## What does “The channel is not currently live” or “No video could be found” mean?\n\nThese messages usually describe the source page, not a VidBee setup problem.\n\n- **The channel is not currently live** means the stream URL points to a channel that is offline right now.\n- **No video could be found** often means the post has no downloadable media, the media was removed, or the post format changed.\n- Open the page in your browser to confirm the media is still available.\n- If the media plays in the browser but not in VidBee, submit feedback with the link and the full error text.\n\n## Why is the download speed slow?\n\n- Check your network and proxy settings.\n- Avoid starting too many tasks at once.\n- Some sites limit bandwidth on their side.\n\n## macOS says “file is damaged”\n\nRemove the quarantine attribute and retry:\n\n```bash\nxattr -rd com.apple.quarantine /Applications/VidBee.app/\n```"
+  }
+]

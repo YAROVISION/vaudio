@@ -493,7 +493,8 @@
     "preferences": "偏好設定",
     "supportedSites": "支援的網站",
     "tools": "工具",
-    "theme": "主題："
+    "theme": "主題：",
+    "help": "說明"
   },
   "notifications": {
     "copyFailed": "複製到剪貼簿失敗",
@@ -2270,5 +2271,21 @@
     "searchFailed": "無法搜尋本機內容，請重新輸入後再試。",
     "openFailed": "無法開啟此結果，內容可能已變更，或該對話正在產生回覆。",
     "contentLimitHint": "每類內文最多顯示前 {{count}} 筆符合結果，請縮小搜尋範圍。"
+  },
+  "help": {
+    "title": "說明與文件",
+    "subtitle": "下載、本地轉錄、AI 提示詞、Cookies 與 RSS 訂閱使用指南",
+    "openOnline": "線上開啟",
+    "searchPlaceholder": "搜尋文件...",
+    "clearSearch": "清除搜尋",
+    "searchResults": "共 {{count}} 筆結果",
+    "noResults": "找不到相符的文件。",
+    "previous": "上一篇",
+    "next": "下一篇",
+    "categories": {
+      "gettingStarted": "快速開始",
+      "features": "核心功能",
+      "setup": "設定與疑難排解"
+    }
   }
 }

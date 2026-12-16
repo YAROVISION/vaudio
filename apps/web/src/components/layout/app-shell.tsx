@@ -31,8 +31,8 @@ export const AppShell = ({ children, page }: AppShellProps) => {
 		{
 			id: "subscriptions",
 			active: page === "subscriptions",
-			icon: appSidebarIcons.subscriptions,
-			label: t("menu.rss"),
+			icon: appSidebarIcons.help,
+			label: t("menu.help"),
 			onClick: () => {
 				void navigate({ to: "/subscriptions" });
 			},

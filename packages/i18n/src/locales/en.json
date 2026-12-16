@@ -493,7 +493,8 @@
     "preferences": "Preferences",
     "supportedSites": "Supported Sites",
     "tools": "Tools",
-    "theme": "Theme:"
+    "theme": "Theme:",
+    "help": "Help"
   },
   "notifications": {
     "copyFailed": "Failed to copy to clipboard",
@@ -2270,5 +2271,21 @@
     "searchFailed": "Could not search local content. Try typing again.",
     "openFailed": "Could not open this result. It may have changed, or its conversation is busy.",
     "contentLimitHint": "Showing the first {{count}} matches per content type. Refine your search for more."
+  },
+  "help": {
+    "title": "Help & Documentation",
+    "subtitle": "User guides for downloads, transcripts, AI prompts, cookies, and RSS",
+    "openOnline": "Open online",
+    "searchPlaceholder": "Search docs...",
+    "clearSearch": "Clear search",
+    "searchResults": "{{count}} results",
+    "noResults": "No matching articles found.",
+    "previous": "Previous",
+    "next": "Next",
+    "categories": {
+      "gettingStarted": "Getting Started",
+      "features": "Features",
+      "setup": "Setup & Troubleshooting"
+    }
   }
 }

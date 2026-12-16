@@ -493,7 +493,8 @@
     "preferences": "Preferenze",
     "supportedSites": "Siti Supportati",
     "tools": "Strumenti",
-    "theme": "Tema:"
+    "theme": "Tema:",
+    "help": "Aiuto"
   },
   "notifications": {
     "copyFailed": "Errore nella copia negli appunti",
@@ -2270,5 +2271,21 @@
     "searchFailed": "Impossibile cercare nei contenuti locali. Digita nuovamente la ricerca.",
     "openFailed": "Impossibile aprire questo risultato. Il contenuto potrebbe essere cambiato o la conversazione è occupata.",
     "contentLimitHint": "Sono mostrate le prime {{count}} corrispondenze per tipo di contenuto. Affina la ricerca."
+  },
+  "help": {
+    "title": "Aiuto e documentazione",
+    "subtitle": "Guide per download, trascrizioni, prompt IA, cookie e RSS",
+    "openOnline": "Apri online",
+    "searchPlaceholder": "Cerca nella documentazione...",
+    "clearSearch": "Cancella ricerca",
+    "searchResults": "{{count}} risultati",
+    "noResults": "Nessun articolo trovato.",
+    "previous": "Precedente",
+    "next": "Successivo",
+    "categories": {
+      "gettingStarted": "Per iniziare",
+      "features": "Funzionalità",
+      "setup": "Configurazione e risoluzione problemi"
+    }
   }
 }

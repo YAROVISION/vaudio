@@ -459,7 +459,9 @@ export function AppLayout() {
 
             <div
               className={
-                currentPage === 'chat' || currentPage === 'settings'
+                currentPage === 'chat' ||
+                currentPage === 'settings' ||
+                currentPage === 'subscriptions'
                   ? 'min-h-0 flex-1 overflow-hidden'
                   : 'min-h-0 flex-1 overflow-y-auto overflow-x-hidden'
               }
