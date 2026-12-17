@@ -357,7 +357,7 @@ function App() {
   return (
     <div className="app">
       <header>
-        <h1>Vaudio</h1>
+        <h1>YAROVISION Vaudio</h1>
         {renderStatus()}
       </header>
       {loading && (
@@ -391,9 +391,7 @@ function App() {
               </div>
               <div className="action-card">
                 <p className="action-title">YAROVISION LLC</p>
-                <p className="action-text">
-                  Launch the Vaudio desktop app, then retry connection.
-                </p>
+                <p className="action-text">Launch the Vaudio desktop app, then retry connection.</p>
               </div>
             </div>
           ) : (

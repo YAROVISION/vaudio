@@ -2275,7 +2275,6 @@
   "help": {
     "title": "說明與文件",
     "subtitle": "下載、本地轉錄、AI 提示詞、Cookies 與 RSS 訂閱使用指南",
-    "openOnline": "線上開啟",
     "searchPlaceholder": "搜尋文件...",
     "clearSearch": "清除搜尋",
     "searchResults": "共 {{count}} 筆結果",

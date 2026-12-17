@@ -2275,7 +2275,6 @@
   "help": {
     "title": "Довідка та документація",
     "subtitle": "Посібники користувача: завантаження, транскрипти, AI-промпти, cookies і RSS",
-    "openOnline": "Відкрити онлайн",
     "searchPlaceholder": "Пошук у довідці...",
     "clearSearch": "Очистити пошук",
     "searchResults": "Знайдено: {{count}}",

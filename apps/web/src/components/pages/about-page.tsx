@@ -92,14 +92,14 @@ export const AboutPage = () => {
 							<div className="space-y-4 px-6 pt-6 pb-4">
 								<div className="flex items-center gap-4">
 									<img
-										alt="Vaudio"
+										alt="YAROVISION Vaudio"
 										className="h-18 w-18 rounded-2xl"
 										src="/app-icon.png"
 									/>
 									<div className="flex-1 space-y-2">
 										<div className="flex flex-wrap items-center gap-3">
 											<h2 className="font-semibold text-2xl leading-tight">
-												Vaudio
+												YAROVISION Vaudio
 											</h2>
 											<Badge variant="secondary">
 												{t("about.versionLabel", {
@@ -119,7 +119,8 @@ export const AboutPage = () => {
 								<div className="min-w-0 space-y-1">
 									<p className="font-medium leading-none">{COMPANY_NAME}</p>
 									<p className="text-muted-foreground text-sm">
-										© {new Date().getFullYear()} {COMPANY_NAME}. Vaudio Web.
+										© {new Date().getFullYear()} {COMPANY_NAME}. YAROVISION
+										Vaudio Web.
 									</p>
 								</div>
 								<div className="flex h-9 w-9 items-center justify-center rounded-full bg-muted/60">
@@ -208,7 +209,7 @@ export const AboutPage = () => {
 										<div className="space-y-1">
 											<p className="font-medium leading-none">{COMPANY_NAME}</p>
 											<p className="text-muted-foreground text-sm">
-												Vaudio{" "}
+												YAROVISION Vaudio{" "}
 												{t("about.versionLabel", {
 													version: appVersion || "-",
 												})}

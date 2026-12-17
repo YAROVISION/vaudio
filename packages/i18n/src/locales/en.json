@@ -2275,7 +2275,6 @@
   "help": {
     "title": "Help & Documentation",
     "subtitle": "User guides for downloads, transcripts, AI prompts, cookies, and RSS",
-    "openOnline": "Open online",
     "searchPlaceholder": "Search docs...",
     "clearSearch": "Clear search",
     "searchResults": "{{count}} results",

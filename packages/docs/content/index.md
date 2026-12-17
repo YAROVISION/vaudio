@@ -19,19 +19,11 @@ These docs start with the four features you will use every day, then cover cooki
 - [Download](/docs/download/): Queue video and audio from 1000+ sites. Format picker, playlists, one-click, cookies, logs.
 - [Transcripts](/docs/transcribe/): Local speech-to-text in 100+ languages, speakers, search, export, offline models.
 - [AI Prompts](/docs/ai-prompts/): Built-in and custom prompts, many providers (cloud or local), share images.
-- [Subscriptions](/docs/rss/): Per-feed folders, keyword filters, latest-only, and manual queue.
 
 ## Setup and access
 
-- [vidbee:// Protocol](/docs/protocol/): Start a download from the browser.
 - [Formats & Containers](/docs/formats/): MP4, MKV, WebM, or yt-dlp defaults.
 - [Cookies](/docs/cookies/): Install the VidBee browser extension first for signed-in downloads; manual alternatives are also available.
 - [FAQ](/docs/faq/): Common errors and fixes.
-
-## Quick links
-
-- [VidBee website](https://vidbee.org/)
-- [Supported sites](https://vidbee.org/supported-sites/)
-- [Features](https://vidbee.org/features/)
 
 Source: https://vidbee.org/docs/index.md

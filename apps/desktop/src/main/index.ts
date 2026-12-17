@@ -543,8 +543,8 @@ export function createWindow(): void {
   const { maximized, ...windowSize } = getMainWindowState()
   const windowOptions: BrowserWindowConstructorOptions = {
     ...windowSize,
-    title: 'Vaudio',
-    backgroundColor: '#2B3034',
+    title: 'YAROVISION Vaudio',
+    backgroundColor: '#2E3124',
     show: false,
     autoHideMenuBar: true,
     icon: appIcon, // Set application icon
@@ -1229,6 +1229,10 @@ app.whenReady().then(async () => {
 
   if (KERNEL_PREPARATION_PREVIEW) {
     log.info('Kernel preparation preview is active')
+  }
+
+  if (process.platform === 'darwin' && app.dock) {
+    app.dock.setIcon(appIcon)
   }
 
   // Create the renderer immediately so first-time preparation has visible feedback.

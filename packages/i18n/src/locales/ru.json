@@ -2275,7 +2275,6 @@
   "help": {
     "title": "Справка и документация",
     "subtitle": "Руководства по загрузкам, транскриптам, AI-промптам, cookies и RSS",
-    "openOnline": "Открыть онлайн",
     "searchPlaceholder": "Поиск по справке...",
     "clearSearch": "Очистить поиск",
     "searchResults": "Найдено: {{count}}",

@@ -2275,7 +2275,6 @@
   "help": {
     "title": "Bantuan & Dokumentasi",
     "subtitle": "Panduan unduhan, transkrip, prompt AI, cookie, dan RSS",
-    "openOnline": "Buka online",
     "searchPlaceholder": "Cari dokumentasi...",
     "clearSearch": "Hapus pencarian",
     "searchResults": "{{count}} hasil",

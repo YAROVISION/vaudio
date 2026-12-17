@@ -2275,7 +2275,6 @@
   "help": {
     "title": "Ayuda y documentación",
     "subtitle": "Guías de descargas, transcripciones, prompts de IA, cookies y RSS",
-    "openOnline": "Abrir en línea",
     "searchPlaceholder": "Buscar en la documentación...",
     "clearSearch": "Limpiar búsqueda",
     "searchResults": "{{count}} resultados",

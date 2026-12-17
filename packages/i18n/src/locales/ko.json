@@ -2275,7 +2275,6 @@
   "help": {
     "title": "도움말 및 문서",
     "subtitle": "다운로드, 전사, AI 프롬프트, 쿠키 및 RSS 사용 가이드",
-    "openOnline": "온라인에서 열기",
     "searchPlaceholder": "문서 검색...",
     "clearSearch": "검색 지우기",
     "searchResults": "{{count}}개 결과",

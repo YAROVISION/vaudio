@@ -2275,7 +2275,6 @@
   "help": {
     "title": "ヘルプとドキュメント",
     "subtitle": "ダウンロード、文字起こし、AIプロンプト、Cookie、RSSのガイド",
-    "openOnline": "オンラインで開く",
     "searchPlaceholder": "ドキュメントを検索...",
     "clearSearch": "検索をクリア",
     "searchResults": "{{count}} 件の結果",

@@ -33,6 +33,8 @@ import catalogData from './catalog-data.json'
 
 export type DocCategoryId = 'features' | 'getting-started' | 'setup'
 
+export type DocLocale = 'en' | 'uk'
+
 export interface DocHeading {
   id: string
   level: number
@@ -40,10 +42,10 @@ export interface DocHeading {
 }
 
 export interface DocEntry {
-  canonical: string
   categoryId: DocCategoryId
   description: string
   headings: DocHeading[]
+  locale: DocLocale
   markdown: string
   order: number
   shortTitle: string

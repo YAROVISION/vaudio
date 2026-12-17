@@ -1,6 +1,12 @@
-import { type DocCategoryId, type DocEntry, docsCatalog, docsImages } from './catalog'
+import {
+  type DocCategoryId,
+  type DocEntry,
+  type DocLocale,
+  docsCatalog,
+  docsImages
+} from './catalog'
 
-export type { DocCategoryId, DocEntry, DocHeading } from './catalog'
+export type { DocCategoryId, DocEntry, DocHeading, DocLocale } from './catalog'
 
 export interface DocCategoryGroup {
   docs: DocEntry[]
@@ -10,46 +16,46 @@ export interface DocCategoryGroup {
 const CATEGORY_ORDER: DocCategoryId[] = ['getting-started', 'features', 'setup']
 
 /**
- * Return all documentation entries in catalog order.
+ * Return all documentation entries in catalog order for the given locale.
  */
-export function getAllDocs(): DocEntry[] {
-  return docsCatalog
+export function getAllDocs(locale: DocLocale = 'en'): DocEntry[] {
+  return docsCatalog.filter((doc) => doc.locale === locale)
 }
 
 /**
- * Group documentation entries by category in display order.
+ * Group documentation entries by category in display order for the given locale.
  */
-export function getDocsByCategory(): DocCategoryGroup[] {
+export function getDocsByCategory(locale: DocLocale = 'en'): DocCategoryGroup[] {
+  const localized = getAllDocs(locale)
   return CATEGORY_ORDER.map((categoryId) => ({
     id: categoryId,
-    docs: docsCatalog
-      .filter((doc) => doc.categoryId === categoryId)
-      .sort((a, b) => a.order - b.order)
+    docs: localized.filter((doc) => doc.categoryId === categoryId).sort((a, b) => a.order - b.order)
   })).filter((group) => group.docs.length > 0)
 }
 
 /**
- * Look up a documentation entry by slug or URL path.
+ * Look up a documentation entry by slug or URL path for the given locale.
  */
-export function getDocBySlug(slugOrPath: string): DocEntry | undefined {
+export function getDocBySlug(slugOrPath: string, locale: DocLocale = 'en'): DocEntry | undefined {
   const normalized = slugOrPath
     .replace(/^https?:\/\/vidbee\.org/, '')
     .replace(/^\/docs\/?/, '')
     .replace(/\/$/, '')
     .trim()
   const targetSlug = normalized === '' ? 'index' : normalized
-  return docsCatalog.find((doc) => doc.slug === targetSlug)
+  return docsCatalog.find((doc) => doc.locale === locale && doc.slug === targetSlug)
 }
 
 /**
- * Search documentation entries by title, description, or markdown body.
+ * Search documentation entries by title, description, or markdown body for the given locale.
  */
-export function searchDocs(query: string): DocEntry[] {
+export function searchDocs(query: string, locale: DocLocale = 'en'): DocEntry[] {
+  const localized = getAllDocs(locale)
   const q = query.trim().toLowerCase()
   if (!q) {
-    return docsCatalog
+    return localized
   }
-  return docsCatalog.filter(
+  return localized.filter(
     (doc) =>
       doc.shortTitle.toLowerCase().includes(q) ||
       doc.title.toLowerCase().includes(q) ||

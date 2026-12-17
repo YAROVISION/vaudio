@@ -22,8 +22,8 @@
   --font-mono:
     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
     monospace;
-  --accent: #DCE5EC;
-  --accent-foreground: #2B3034;
+  --accent: #e2ecd5;
+  --accent-foreground: #2e3124;
 }
 
 @theme inline {
@@ -40,8 +40,8 @@
   --font-mono:
     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
     monospace;
-  --accent: #38444C;
-  --accent-foreground: #B9C7D2;
+  --accent: #506602;
+  --accent-foreground: #8be0c8;
 }
 
 /* Scale the in-app markdown as a whole so code, tables, and headings stay in proportion. */

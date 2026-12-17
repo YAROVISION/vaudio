@@ -2275,7 +2275,6 @@
   "help": {
     "title": "Hilfe & Dokumentation",
     "subtitle": "Anleitungen für Downloads, Transkripte, KI-Prompts, Cookies und RSS",
-    "openOnline": "Online öffnen",
     "searchPlaceholder": "Dokumentation durchsuchen...",
     "clearSearch": "Suche löschen",
     "searchResults": "{{count}} Ergebnisse",
